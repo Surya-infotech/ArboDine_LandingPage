@@ -158,8 +158,8 @@ const FAQPage = () => {
             mt: 8,
             p: 4,
             borderRadius: 4,
-            background: 'linear-gradient(135deg, rgba(138, 177, 125, 0.12) 0%, rgba(85, 139, 75, 0.18) 100%)',
-            border: '1px solid rgba(138, 177, 125, 0.3)',
+            background: 'linear-gradient(135deg, rgba(16, 42, 67, 0.12) 0%, rgba(85, 139, 75, 0.18) 100%)',
+            border: '1px solid rgba(16, 42, 67, 0.3)',
             textAlign: 'center'
           }}
         >
@@ -177,7 +177,7 @@ const FAQPage = () => {
               startIcon={<SupportAgentIcon />}
               sx={{
                 borderRadius: 50,
-                borderColor: '#558b4b',
+                borderColor: '#0B1E30',
                 color: '#2e5924',
                 px: 3,
                 py: 1.2,
@@ -185,7 +185,7 @@ const FAQPage = () => {
                 fontWeight: 600,
                 '&:hover': {
                   borderColor: '#3e6d33',
-                  background: 'rgba(138, 177, 125, 0.15)'
+                  background: 'rgba(16, 42, 67, 0.15)'
                 }
               }}
             >
@@ -198,7 +198,7 @@ const FAQPage = () => {
               startIcon={<RocketLaunchIcon />}
               sx={{
                 borderRadius: 50,
-                background: '#558b4b',
+                background: '#0B1E30',
                 color: '#fff',
                 px: 3.5,
                 py: 1.2,

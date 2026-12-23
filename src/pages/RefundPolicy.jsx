@@ -100,7 +100,7 @@ const RefundPolicy = () => {
         {/* Quick Links Table of Contents */}
         <Box className="toc-container">
           <Box className="toc-header">
-            <InfoOutlinedIcon sx={{ fontSize: 18, color: '#10b981' }} />
+            <InfoOutlinedIcon sx={{ fontSize: 18, color: '#102A43' }} />
             Quick Navigation &amp; Key Sections
           </Box>
           <Box className="toc-pills">

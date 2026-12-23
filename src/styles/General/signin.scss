@@ -50,7 +50,7 @@ body {
 
             h2 {
                 text-align: center !important;
-                color: var(--primary-color, #111827);
+                color: var(--primary-color, #102A43);
                 font-size: 24px;
                 font-weight: 700;
                 letter-spacing: 0.2px;
@@ -511,14 +511,14 @@ body {
 
                 &.demo-owner-btn,
                 &.demo-manager-btn {
-                    background: color-mix(in srgb, var(--primary-color, #1b8a36) 8%, #ffffff);
-                    color: var(--primary-color, #1b8a36);
-                    border-color: color-mix(in srgb, var(--primary-color, #1b8a36) 30%, transparent);
+                    background: color-mix(in srgb, var(--primary-color, #102A43) 8%, #ffffff);
+                    color: var(--primary-color, #102A43);
+                    border-color: color-mix(in srgb, var(--primary-color, #102A43) 30%, transparent);
 
                     &:hover {
-                        background: color-mix(in srgb, var(--primary-color, #1b8a36) 15%, #ffffff);
-                        border-color: var(--primary-color, #1b8a36);
-                        box-shadow: 0 4px 14px color-mix(in srgb, var(--primary-color, #1b8a36) 20%, transparent);
+                        background: color-mix(in srgb, var(--primary-color, #102A43) 15%, #ffffff);
+                        border-color: var(--primary-color, #102A43);
+                        box-shadow: 0 4px 14px color-mix(in srgb, var(--primary-color, #102A43) 20%, transparent);
 
                         .demo-btn-icon {
                             transform: scale(1.12);
@@ -634,7 +634,7 @@ body {
             h3 {
                 font-size: 20px;
                 font-weight: 700;
-                color: var(--primary-color, #111827);
+                color: var(--primary-color, #102A43);
                 margin: 0 0 6px 0;
             }
 
@@ -836,7 +836,7 @@ body {
                 .otp-phone-number {
                     font-size: 16px;
                     font-weight: 700;
-                    color: var(--primary-color, #111827);
+                    color: var(--primary-color, #102A43);
                     letter-spacing: 0.5px;
                 }
             }
@@ -899,7 +899,7 @@ body {
                     font-weight: 500;
 
                     .timer-count {
-                        color: var(--primary-color, #111827);
+                        color: var(--primary-color, #102A43);
                         font-weight: 700;
                     }
                 }
@@ -952,7 +952,7 @@ body {
                     }
 
                     &.valid {
-                        color: #10b981;
+                        color: #102A43;
                         font-weight: 600;
                     }
 

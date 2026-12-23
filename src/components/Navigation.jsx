@@ -126,7 +126,7 @@ const Navigation = () => {
           path: '/solutions/restaurant-pos-system',
           icon: <PosIcon fontSize="small" />,
           badge: 'Popular',
-          badgeColor: '#028802'
+          badgeColor: '#102A43'
         },
         {
           text: 'Kitchen Display System (KDS)',
@@ -200,7 +200,7 @@ const Navigation = () => {
           path: '/features/hrms-management',
           icon: <AssetIcon fontSize="small" />,
           badge: 'New',
-          badgeColor: '#028802'
+          badgeColor: '#102A43'
         },
         {
           text: 'Finance & Expense Control',
@@ -282,8 +282,8 @@ const Navigation = () => {
       description: 'Enterprise speed, open hardware & zero locked-in fees',
       path: '/why-savoryops',
       icon: <InfoOutlinedIcon fontSize="small" />,
-      iconColor: '#059669',
-      bgColor: 'rgba(5, 150, 105, 0.1)'
+      iconColor: '#1D4268',
+      bgColor: 'rgba(16, 42, 67, 0.1)'
     },
     {
       title: 'Blog & Insights',
@@ -634,8 +634,8 @@ const Navigation = () => {
                   width: 8,
                   height: 8,
                   borderRadius: '50%',
-                  backgroundColor: '#10b981',
-                  boxShadow: '0 0 0 3px rgba(16, 185, 129, 0.2)'
+                  backgroundColor: '#102A43',
+                  boxShadow: '0 0 0 3px rgba(16, 42, 67, 0.2)'
                 }}
               />
               <Typography sx={{ fontSize: '0.74rem', color: '#475569', fontWeight: 550 }}>
@@ -809,8 +809,8 @@ const Navigation = () => {
                   mt: 2.2,
                   p: '13px 18px',
                   borderRadius: '14px',
-                  background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(59, 130, 246, 0.08))',
-                  border: '1px solid rgba(16, 185, 129, 0.2)',
+                  background: 'linear-gradient(135deg, rgba(16, 42, 67, 0.08), rgba(59, 130, 246, 0.08))',
+                  border: '1px solid rgba(16, 42, 67, 0.2)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
@@ -1522,14 +1522,14 @@ const Navigation = () => {
                 }}
                 endIcon={<ArrowForwardIcon sx={{ fontSize: 16 }} />}
                 sx={{
-                  background: 'linear-gradient(135deg, #059669 0%, #028802 100%)',
+                  background: 'linear-gradient(135deg, #1D4268 0%, #102A43 100%)',
                   color: 'white',
                   fontWeight: 700,
                   width: '100%',
                   textTransform: 'none',
                   borderRadius: '9999px',
                   py: 1.2,
-                  boxShadow: '0 4px 14px rgba(2, 136, 2, 0.32)'
+                  boxShadow: '0 4px 14px rgba(16, 42, 67, 0.32)'
                 }}
               >
                 Start Free Trial

@@ -136,7 +136,7 @@ const DemoRequestModal = () => {
         }}
       >
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.2 }}>
-          <CalendarTodayOutlinedIcon sx={{ color: 'var(--primary-color, #028802)' }} />
+          <CalendarTodayOutlinedIcon sx={{ color: 'var(--primary-color, #102A43)' }} />
           <Typography variant="h6" sx={{ fontWeight: 700, fontSize: '1.1rem', color: '#0f172a' }}>
             Book a 1-on-1 ArboDine Demo
           </Typography>
@@ -149,7 +149,7 @@ const DemoRequestModal = () => {
       <DialogContent sx={{ p: 3 }}>
         {submitted ? (
           <Box sx={{ textAlign: 'center', py: 3 }}>
-            <CheckCircleOutlineIcon sx={{ fontSize: 56, color: 'var(--primary-color, #028802)', mb: 1.5 }} />
+            <CheckCircleOutlineIcon sx={{ fontSize: 56, color: 'var(--primary-color, #102A43)', mb: 1.5 }} />
             <Typography variant="h6" sx={{ fontWeight: 700, mb: 1, color: '#0f172a' }}>
               Demo Request Confirmed
             </Typography>
@@ -160,7 +160,7 @@ const DemoRequestModal = () => {
               variant="contained"
               onClick={handleClose}
               sx={{
-                bgcolor: 'var(--primary-color, #028802)',
+                bgcolor: 'var(--primary-color, #102A43)',
                 '&:hover': { bgcolor: 'var(--primary-dark, #016b01)' },
                 borderRadius: 2,
                 textTransform: 'none',
@@ -260,7 +260,7 @@ const DemoRequestModal = () => {
                 variant="contained"
                 disabled={submitting}
                 sx={{
-                  bgcolor: 'var(--primary-color, #028802)',
+                  bgcolor: 'var(--primary-color, #102A43)',
                   '&:hover': { bgcolor: 'var(--primary-dark, #016b01)' },
                   borderRadius: 2,
                   textTransform: 'none',

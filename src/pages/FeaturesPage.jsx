@@ -80,7 +80,7 @@ import { openDemoRequestModal } from '../utils/demoModalEvent';
 import '../styles/pages/featurespage.scss';
 
 const ICON_SIZE = { fontSize: 24 };
-const FEATURE_COLOR = 'var(--primary-color, #10b981)';
+const FEATURE_COLOR = 'var(--primary-color, #102A43)';
 
 const CATEGORIES = [
   { id: 'all', label: 'All Modules & Features' },
@@ -833,9 +833,9 @@ const FeaturesPage = () => {
             size="small"
             sx={{
               fontWeight: 800,
-              background: 'rgba(16, 185, 129, 0.1)',
-              color: 'var(--primary-color, #10b981)',
-              border: '1px solid rgba(16, 185, 129, 0.25)',
+              background: 'rgba(16, 42, 67, 0.1)',
+              color: 'var(--primary-color, #102A43)',
+              border: '1px solid rgba(16, 42, 67, 0.25)',
               mb: 1.5
             }}
           />
@@ -901,8 +901,8 @@ const FeaturesPage = () => {
                   transition: 'all 0.25s ease',
                   '&.Mui-selected': {
                     color: '#ffffff !important',
-                    background: 'linear-gradient(135deg, var(--primary-color, #10b981), #059669)',
-                    boxShadow: '0 4px 12px rgba(16, 185, 129, 0.3)'
+                    background: 'linear-gradient(135deg, var(--primary-color, #102A43), #1D4268)',
+                    boxShadow: '0 4px 12px rgba(16, 42, 67, 0.3)'
                   }
                 }}
               />
@@ -963,7 +963,7 @@ const FeaturesPage = () => {
                   <Typography
                     variant="subtitle2"
                     className="feature-subtitle"
-                    sx={{ fontWeight: 700, fontSize: '0.8rem', color: 'var(--primary-color, #10b981)', mb: 1.2 }}
+                    sx={{ fontWeight: 700, fontSize: '0.8rem', color: 'var(--primary-color, #102A43)', mb: 1.2 }}
                   >
                     {feature.subtitle}
                   </Typography>
@@ -976,7 +976,7 @@ const FeaturesPage = () => {
                     {feature.description}
                   </Typography>
 
-                  <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5, color: 'var(--primary-color, #10b981)', fontSize: '0.84rem', fontWeight: 700, mt: 'auto' }}>
+                  <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5, color: 'var(--primary-color, #102A43)', fontSize: '0.84rem', fontWeight: 700, mt: 'auto' }}>
                     <span>Explore Module Details</span>
                     <ArrowForwardIcon sx={{ fontSize: 14 }} />
                   </Box>

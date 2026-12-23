@@ -601,7 +601,7 @@ const WhySavoryOps = () => {
                     fontWeight: 700,
                     borderRadius: '50px',
                     padding: '12px 28px',
-                    '&:hover': { background: '#16a34a' }
+                    '&:hover': { background: '#102A43' }
                   }}
                   endIcon={<ArrowForwardIcon />}
                 >

@@ -70,13 +70,13 @@ const FoodCostCalculator = () => {
 
     let healthStatus = 'optimal';
     let statusMessage = 'Healthy Food Cost Range (28% - 32%)';
-    let statusColor = '#10b981';
+    let statusColor = '#102A43';
 
     const numPct = parseFloat(percentage);
     if (numPct < 25) {
       healthStatus = 'low';
       statusMessage = 'High Margin / Low COGS (Typical for QSR, Pizza/Pasta & Cafes)';
-      statusColor = '#059669';
+      statusColor = '#1D4268';
     } else if (numPct > 34) {
       healthStatus = 'high';
       statusMessage = 'Above Industry Benchmark — Check for portion waste, unrecorded comps, or underpricing';
@@ -311,7 +311,7 @@ const FoodCostCalculator = () => {
                   {parseFloat(periodResults.percentage) > 34 ? (
                     <WarningAmberIcon sx={{ color: '#ef4444', fontSize: 18 }} />
                   ) : (
-                    <CheckCircleIcon sx={{ color: '#10b981', fontSize: 18 }} />
+                    <CheckCircleIcon sx={{ color: '#102A43', fontSize: 18 }} />
                   )}
                   <Typography variant="caption" sx={{ color: '#e2e8f0', fontWeight: 600 }}>
                     {periodResults.statusMessage}
@@ -489,7 +489,7 @@ const FoodCostCalculator = () => {
                   variant="h2"
                   sx={{
                     fontWeight: 900,
-                    color: parseFloat(dishResults.percentage) > 34 ? '#ef4444' : '#10b981',
+                    color: parseFloat(dishResults.percentage) > 34 ? '#ef4444' : '#102A43',
                     lineHeight: 1.1,
                     my: 0.5
                   }}

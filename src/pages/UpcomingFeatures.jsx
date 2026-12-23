@@ -52,7 +52,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Instant audible sound chimes and persistent notification center across Owner Web, Customer Website, Employee App, and Diner App.',
     link: '/features/push-notifications',
     icon: <PushNotificationIcon sx={{ fontSize: 24 }} />,
-    color: '#10b981'
+    color: '#102A43'
   },
   {
     title: 'Phone Number OTP Login',
@@ -116,7 +116,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Station-wise shift openings, Cash In/Out drawer movements, blind counted cash closeouts, discrepancy tracking, and printable Z-Report slips.',
     link: '/features/pos-register-shifts',
     icon: <RegisterShiftIcon sx={{ fontSize: 24 }} />,
-    color: '#10b981'
+    color: '#102A43'
   },
   {
     title: 'Multi-Station & Public POS',
@@ -180,7 +180,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Manage shift templates, staff rosters, mobile Time Clock attendance, leave & shift swaps, pay profiles, and automated payroll runs with employee payslips.',
     link: '/features/hrms-management',
     icon: <GroupsIcon sx={{ fontSize: 24 }} />,
-    color: '#028802'
+    color: '#102A43'
   },
   {
     title: 'Membership & VIP Perks',
@@ -220,7 +220,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Branch stock count sessions with blind-count permissions, variance approvals, USB scanning, and offline mobile camera counting in Employee App.',
     link: '/features/physical-stock-counts',
     icon: <StockCountIcon sx={{ fontSize: 24 }} />,
-    color: '#10b981'
+    color: '#102A43'
   },
   {
     title: 'Customer 360° & Guest Insights',
@@ -338,7 +338,7 @@ const UpcomingFeatures = () => {
                 px: 3,
                 fontSize: { xs: '0.85rem', sm: '0.95rem' },
                 '&.Mui-selected': {
-                  background: 'var(--primary-color, #10b981)',
+                  background: 'var(--primary-color, #102A43)',
                   color: '#ffffff'
                 }
               }}
@@ -355,7 +355,7 @@ const UpcomingFeatures = () => {
                 px: 3,
                 fontSize: { xs: '0.85rem', sm: '0.95rem' },
                 '&.Mui-selected': {
-                  background: 'var(--primary-color, #10b981)',
+                  background: 'var(--primary-color, #102A43)',
                   color: '#ffffff'
                 }
               }}
@@ -409,7 +409,7 @@ const UpcomingFeatures = () => {
                         label="Live in v4.0"
                         size="small"
                         sx={{
-                          background: 'linear-gradient(135deg, #10b981, #059669)',
+                          background: 'linear-gradient(135deg, #102A43, #1D4268)',
                           color: '#ffffff',
                           fontWeight: 700,
                           fontSize: '0.75rem'

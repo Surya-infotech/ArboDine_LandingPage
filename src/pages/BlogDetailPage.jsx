@@ -115,8 +115,8 @@ const BlogDetailPage = () => {
             variant="contained"
             startIcon={<ArrowBackIcon />}
             sx={{
-              bgcolor: 'var(--primary-color, #059669)',
-              '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #059669) 85%, #000)' },
+              bgcolor: 'var(--primary-color, #102A43)',
+              '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #102A43) 85%, #000)' },
               textTransform: 'none',
               borderRadius: '50px',
               px: 3,
@@ -215,7 +215,7 @@ const BlogDetailPage = () => {
             {post.tableOfContents && post.tableOfContents.length > 0 && (
               <div className="sidebar-widget">
                 <div className="widget-title">
-                  <FormatListBulletedIcon sx={{ fontSize: 18, color: 'var(--primary-color, #059669)' }} />
+                  <FormatListBulletedIcon sx={{ fontSize: 18, color: 'var(--primary-color, #102A43)' }} />
                   Table of Contents
                 </div>
                 <ul className="toc-list">
@@ -245,7 +245,7 @@ const BlogDetailPage = () => {
             {/* Social Sharing */}
             <div className="sidebar-widget">
               <div className="widget-title">
-                <ShareIcon sx={{ fontSize: 18, color: 'var(--primary-color, #059669)' }} />
+                <ShareIcon sx={{ fontSize: 18, color: 'var(--primary-color, #102A43)' }} />
                 Share Article
               </div>
               <div className="share-buttons-row">
@@ -286,7 +286,7 @@ const BlogDetailPage = () => {
 
             {/* In-sidebar Product Promotion */}
             <div className="sidebar-widget sidebar-cta">
-              <RocketLaunchIcon sx={{ fontSize: 28, color: 'var(--primary-color, #059669)', mb: 1 }} />
+              <RocketLaunchIcon sx={{ fontSize: 28, color: 'var(--primary-color, #102A43)', mb: 1 }} />
               <h4>Modernize Your Restaurant</h4>
               <p>
                 Eliminate order chaos, track ingredient costs in real-time, and run multi-branch operations seamlessly with {softwareName || 'ArboDine'}.
@@ -297,8 +297,8 @@ const BlogDetailPage = () => {
                 variant="contained"
                 fullWidth
                 sx={{
-                  bgcolor: 'var(--primary-color, #059669)',
-                  '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #059669) 85%, #000)' },
+                  bgcolor: 'var(--primary-color, #102A43)',
+                  '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #102A43) 85%, #000)' },
                   textTransform: 'none',
                   fontWeight: 700,
                   borderRadius: '50px',
@@ -316,7 +316,7 @@ const BlogDetailPage = () => {
             {post.keyTakeaways && post.keyTakeaways.length > 0 && (
               <div className="key-takeaways-card">
                 <div className="takeaways-heading">
-                  <CheckCircleIcon sx={{ fontSize: 20, color: 'var(--primary-color, #059669)' }} />
+                  <CheckCircleIcon sx={{ fontSize: 20, color: 'var(--primary-color, #102A43)' }} />
                   Executive Summary & Key Takeaways
                 </div>
                 <ul>
@@ -395,7 +395,7 @@ const BlogDetailPage = () => {
             {post.faqs && post.faqs.length > 0 && (
               <section id="frequently-asked-questions" className="article-section blog-faq-section">
                 <h2>
-                  <HelpOutlineIcon sx={{ mr: 1, verticalAlign: 'middle', color: 'var(--primary-color, #059669)' }} />
+                  <HelpOutlineIcon sx={{ mr: 1, verticalAlign: 'middle', color: 'var(--primary-color, #102A43)' }} />
                   Frequently Asked Questions (KOT FAQ)
                 </h2>
                 <div className="blog-faq-accordion-wrap">
@@ -407,7 +407,7 @@ const BlogDetailPage = () => {
                       disableGutters
                     >
                       <AccordionSummary
-                        expandIcon={<ExpandMoreIcon sx={{ color: 'var(--primary-color, #059669)' }} />}
+                        expandIcon={<ExpandMoreIcon sx={{ color: 'var(--primary-color, #102A43)' }} />}
                         className="blog-faq-summary"
                       >
                         <Typography component="h3" sx={{ fontWeight: 700, fontSize: '1.05rem', color: '#0f172a' }}>
@@ -462,7 +462,7 @@ const BlogDetailPage = () => {
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: '6px',
-                      color: 'var(--primary-color, #059669)',
+                      color: 'var(--primary-color, #102A43)',
                       fontWeight: 600,
                       fontSize: '0.875rem',
                       textDecoration: 'none'
@@ -550,7 +550,7 @@ const BlogDetailPage = () => {
         <Alert
           onClose={() => setCopiedToastOpen(false)}
           severity="success"
-          sx={{ width: '100%', bgcolor: '#065f46', color: '#ffffff' }}
+          sx={{ width: '100%', bgcolor: '#0B1E30', color: '#ffffff' }}
         >
           Article link copied to clipboard!
         </Alert>

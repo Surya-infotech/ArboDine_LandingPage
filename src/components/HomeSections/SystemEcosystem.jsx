@@ -192,8 +192,8 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
         <Box className="ecosystem-header" sx={{ textAlign: 'center', mb: { xs: 4, md: 6 } }}>
           {showBadge && (
             <Box className="ecosystem-badge" sx={{ display: 'inline-flex', alignItems: 'center', mb: 1.5 }}>
-              <AppsIcon sx={{ fontSize: 16, mr: 0.8, color: 'var(--primary-color, #10b981)' }} />
-              <Typography variant="overline" sx={{ fontWeight: 800, letterSpacing: '0.1em', color: 'var(--primary-color, #10b981)' }}>
+              <AppsIcon sx={{ fontSize: 16, mr: 0.8, color: 'var(--primary-color, #102A43)' }} />
+              <Typography variant="overline" sx={{ fontWeight: 800, letterSpacing: '0.1em', color: 'var(--primary-color, #102A43)' }}>
                 COMPLETE SYSTEM ECOSYSTEM
               </Typography>
             </Box>
@@ -212,7 +212,7 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
             {title || (
               <>
                 6 Interconnected Platforms.{' '}
-                <span style={{ color: 'var(--primary-color, #10b981)' }}>One Unified SaaS Platform.</span>
+                <span style={{ color: 'var(--primary-color, #102A43)' }}>One Unified SaaS Platform.</span>
               </>
             )}
           </Typography>
@@ -294,12 +294,12 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                   '&.Mui-selected': {
                     color: '#ffffff !important',
                     fontWeight: 700,
-                    background: 'linear-gradient(135deg, var(--primary-color, #10b981), #059669)',
-                    boxShadow: '0 4px 14px rgba(16, 185, 129, 0.35)'
+                    background: 'linear-gradient(135deg, var(--primary-color, #102A43), #1D4268)',
+                    boxShadow: '0 4px 14px rgba(16, 42, 67, 0.35)'
                   },
                   '&:hover:not(.Mui-selected)': {
-                    background: 'rgba(16, 185, 129, 0.08)',
-                    color: 'var(--primary-color, #10b981)'
+                    background: 'rgba(16, 42, 67, 0.08)',
+                    color: 'var(--primary-color, #102A43)'
                   }
                 }}
               />
@@ -327,9 +327,9 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                   size="small"
                   sx={{
                     fontWeight: 700,
-                    background: 'rgba(16, 185, 129, 0.12)',
-                    color: 'var(--primary-color, #10b981)',
-                    border: '1px solid rgba(16, 185, 129, 0.25)'
+                    background: 'rgba(16, 42, 67, 0.12)',
+                    color: 'var(--primary-color, #102A43)',
+                    border: '1px solid rgba(16, 42, 67, 0.25)'
                   }}
                 />
               </Box>
@@ -361,7 +361,7 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
 
               {/* Target Roles Strip */}
               <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.8, mb: 2.2, flexWrap: 'wrap' }}>
-                <BadgeIcon sx={{ fontSize: 16, color: 'var(--primary-color, #10b981)' }} />
+                <BadgeIcon sx={{ fontSize: 16, color: 'var(--primary-color, #102A43)' }} />
                 <Typography variant="caption" sx={{ fontWeight: 700, color: 'var(--text-secondary, #64748b)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
                   Built For:
                 </Typography>
@@ -396,7 +396,7 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                       border: '1px solid rgba(226, 232, 240, 0.8)'
                     }}
                   >
-                    <CheckCircleIcon sx={{ fontSize: 16, color: 'var(--primary-color, #10b981)', mt: 0.25, flexShrink: 0 }} />
+                    <CheckCircleIcon sx={{ fontSize: 16, color: 'var(--primary-color, #102A43)', mt: 0.25, flexShrink: 0 }} />
                     <Typography variant="body2" sx={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--text-primary, #1e293b)', lineHeight: 1.35 }}>
                       {capability}
                     </Typography>
@@ -412,14 +412,14 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                   variant="contained"
                   endIcon={<ArrowForwardIcon />}
                   sx={{
-                    background: 'linear-gradient(135deg, var(--primary-color, #10b981), #059669)',
+                    background: 'linear-gradient(135deg, var(--primary-color, #102A43), #1D4268)',
                     fontWeight: 700,
                     textTransform: 'none',
                     px: 2.8,
                     py: 1,
                     fontSize: '0.9rem',
                     borderRadius: 2,
-                    boxShadow: '0 4px 14px rgba(16, 185, 129, 0.3)'
+                    boxShadow: '0 4px 14px rgba(16, 42, 67, 0.3)'
                   }}
                 >
                   {currentModule.primaryLinkText}
@@ -439,8 +439,8 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                       fontSize: '0.9rem',
                       borderRadius: 2,
                       '&:hover': {
-                        borderColor: 'var(--primary-color, #10b981)',
-                        color: 'var(--primary-color, #10b981)'
+                        borderColor: 'var(--primary-color, #102A43)',
+                        color: 'var(--primary-color, #102A43)'
                       }
                     }}
                   >
@@ -508,7 +508,7 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                       gap: 0.6
                     }}
                   >
-                    <Box sx={{ width: 6, height: 6, borderRadius: '50%', background: '#34d399' }} />
+                    <Box sx={{ width: 6, height: 6, borderRadius: '50%', background: '#C6A15B' }} />
                     <Typography variant="caption" sx={{ color: '#ffffff', fontWeight: 700, fontSize: '0.72rem' }}>
                       Active Module
                     </Typography>
@@ -526,8 +526,8 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                   }}
                 >
                   <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.8, mb: 0.8 }}>
-                    <SpeedIcon sx={{ fontSize: 18, color: '#34d399' }} />
-                    <Typography variant="subtitle2" sx={{ fontWeight: 700, color: '#34d399', fontSize: '0.85rem' }}>
+                    <SpeedIcon sx={{ fontSize: 18, color: '#C6A15B' }} />
+                    <Typography variant="subtitle2" sx={{ fontWeight: 700, color: '#C6A15B', fontSize: '0.85rem' }}>
                       Enterprise Advantage
                     </Typography>
                   </Box>

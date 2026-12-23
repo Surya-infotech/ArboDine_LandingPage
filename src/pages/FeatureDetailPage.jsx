@@ -474,7 +474,7 @@ const FeatureDetailPage = () => {
                   disableGutters
                 >
                   <AccordionSummary
-                    expandIcon={<ExpandMoreIcon sx={{ color: 'var(--primary-color, #10b981)' }} />}
+                    expandIcon={<ExpandMoreIcon sx={{ color: 'var(--primary-color, #102A43)' }} />}
                     className="faq-summary"
                   >
                     <Typography component="h3" className="faq-question">
