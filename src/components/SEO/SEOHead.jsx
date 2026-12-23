@@ -150,7 +150,7 @@ const SEOHead = ({
         },
         'publisher': {
           '@type': 'Organization',
-          'name': 'SavoryOps',
+          'name': 'ArboDine',
           'url': 'https://website.savoryops.com',
           'logo': {
             '@type': 'ImageObject',
@@ -171,8 +171,8 @@ const SEOHead = ({
       schemas.push({
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
-        'name': 'SavoryOps',
-        'alternateName': ['SavoryOps SaaS', 'SavoryOps Restaurant Management System', 'SavoryOps POS'],
+        'name': 'ArboDine',
+        'alternateName': ['ArboDine SaaS', 'ArboDine Restaurant Management System', 'ArboDine POS'],
         'applicationCategory': 'RestaurantManagementApplication',
         'operatingSystem': 'Web, Cloud, iOS, Android',
         'url': 'https://website.savoryops.com',
@@ -280,7 +280,7 @@ const SEOHead = ({
         'tool': [
           {
             '@type': 'HowToTool',
-            'name': 'SavoryOps Interactive Food Cost Calculator'
+            'name': 'ArboDine Interactive Food Cost Calculator'
           }
         ],
         'step': [
@@ -325,7 +325,7 @@ const SEOHead = ({
         },
         'publisher': {
           '@type': 'Organization',
-          'name': 'SavoryOps',
+          'name': 'ArboDine',
           'url': 'https://website.savoryops.com',
           'logo': {
             '@type': 'ImageObject',

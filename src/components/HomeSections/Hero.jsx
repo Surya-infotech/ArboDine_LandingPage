@@ -179,7 +179,7 @@ const Hero = () => {
               >
                 <img
                   src="/images/hero-platform.jpg"
-                  alt="SavoryOps Cloud Restaurant Management Operating System"
+                  alt="ArboDine Cloud Restaurant Management Operating System"
                   decoding="async"
                   fetchPriority="high"
                   style={{
