@@ -6,7 +6,7 @@ const emptyGeneralSetting = {
   description: 'ArboDine is an all-in-one, cloud-based system to streamline multi-location restaurant operations.',
   email: 'info@savoryops.com',
   phone: '+91 7621908664',
-  version: '3.1.0',
+  version: '1.0.0',
   copyright: '@2026 All Rights reserved',
   maintainedby: 'ArboDine',
   address: '',
