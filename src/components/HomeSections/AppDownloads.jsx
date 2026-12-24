@@ -8,7 +8,7 @@ const googlePlayBadgeUrl =
 const appLinks = [
   {
     id: 'user',
-    name: 'ArboDine: Dine & Food Order',
+    name: 'ArboDine: Order & Dine',
     description:
       'Empower diners with v4.0.3 mobile ordering: browse dynamic homepage showcases, customize time-gated combo & unlimited deals, scan table QRs with 1-tap Call Waiter assistance, sign in via phone SMS OTP, and track live kitchen progress.',
     href: 'https://play.google.com/store/apps/details?id=com.savoryops',
@@ -31,7 +31,7 @@ const AppDownloads = () => {
 
   const resolvedAppLinks = appLinks.map((app) => {
     const brand = softwareName || 'ArboDine';
-    if (app.id === 'user') return { ...app, name: `${brand}: Dine & Food Order` };
+    if (app.id === 'user') return { ...app, name: `${brand}: Order & Dine` };
     if (app.id === 'employee') return { ...app, name: `${brand} Crew: POS & Staff` };
     return app;
   });

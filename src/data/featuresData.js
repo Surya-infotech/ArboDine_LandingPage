@@ -1470,8 +1470,8 @@ export const FEATURES_DATA = {
       'Delivery Driver Mode: Assigned dispatch queue, turn-by-turn GPS navigation, in-app customer calling, and doorstep payment confirmation.'
     ],
     faqs: [
-      { question: 'Does each employee need to download a different app from the app store?', answer: 'No. Every staff member downloads the same "ArboDine Employee App". Once they sign in with their credentials, the app detects their assigned role and displays only the features relevant to their job.' },
-      { question: 'What platforms is the Employee App available on?', answer: 'The ArboDine Employee App runs smoothly on both iOS (iPhones/iPads) and Android phones/tablets.' },
+      { question: 'Does each employee need to download a different app from the app store?', answer: 'No. Every staff member downloads the same "ArboDine Crew: POS & Staff" app. Once they sign in with their credentials, the app detects their assigned role and displays only the features relevant to their job.' },
+      { question: 'What platforms is the Employee App available on?', answer: 'ArboDine Crew: POS & Staff runs smoothly on both iOS (iPhones/iPads) and Android phones/tablets.' },
       { question: 'Can an employee with multiple roles switch modes?', answer: 'Yes. If a staff member is assigned multiple roles (for instance, Manager and Cashier), they can toggle between authorized roles directly within the app profile settings.' },
       { question: 'What network requirements are needed for the Employee App?', answer: 'The app is optimized for low-bandwidth environments, consuming minimal data while ensuring lightning-fast updates across waitstaff, kitchen display, and cashier stations.' }
     ],
@@ -1495,7 +1495,7 @@ export const FEATURES_DATA = {
     ],
     h1: 'Branded Customer Mobile Ordering & Real-Time Order Tracking App',
     subtitle: 'Engage diners with digital menu browsing, contactless QR ordering, takeout, home delivery, 5-stage live order tracking, and table reservations.',
-    overview: 'Third-party delivery platforms charge exorbitant 25% to 35% commission fees while keeping your valuable customer relationship data. The ArboDine Customer Mobile App gives you direct, commission-free digital ordering for Dine-In, Takeaway, and Home Delivery. Diners enjoy visual food menus with dietary filters, real-time step-by-step order tracking, advance table reservations, and 1-tap reordering of their favorite dishes.',
+    overview: 'Third-party delivery platforms charge exorbitant 25% to 35% commission fees while keeping your valuable customer relationship data. ArboDine: Order & Dine (our Customer Mobile App) gives you direct, commission-free digital ordering for Dine-In, Takeaway, and Home Delivery. Diners enjoy visual food menus with dietary filters, real-time step-by-step order tracking, advance table reservations, and 1-tap reordering of their favorite dishes.',
     benefits: [
       { title: 'Zero Third-Party Commissions', desc: 'Retain 100% of your delivery and takeout revenue without paying 30% aggregator platform fees.' },
       { title: 'Seamless QR Table Ordering', desc: 'Diners scan table QR codes to browse the menu, customize items, and place orders directly from their personal phones.' },
@@ -1722,9 +1722,9 @@ export const FEATURES_DATA = {
       'Contactless Doorstep Proof of Delivery: Mark orders as delivered with customer signature or driver timestamp verification.'
     ],
     faqs: [
-      { question: 'Do my delivery drivers need separate hardware or devices?', answer: 'No. Delivery drivers simply install the ArboDine Employee App on their Android or iOS smartphone. Logging in with their driver credentials automatically presents the optimized delivery screen.' },
+      { question: 'Do my delivery drivers need separate hardware or devices?', answer: 'No. Delivery drivers simply install ArboDine Crew: POS & Staff on their Android or iOS smartphone. Logging in with their driver credentials automatically presents the optimized delivery screen.' },
       { question: 'How does Cash on Delivery (COD) reconciliation work?', answer: 'When an order is marked as Cash on Delivery, the system logs the exact payable amount against the assigned driver. Upon returning to the restaurant, the cashier opens the Driver Reconciliation screen, accepts the cash, and balances the order.' },
-      { question: 'Can customers track their delivery driver in real time?', answer: 'Yes. Diners using the ArboDine User Website or Customer Mobile App receive live status notifications and step-by-step order progress tracking.' }
+      { question: 'Can customers track their delivery driver in real time?', answer: 'Yes. Diners using the ArboDine User Website or ArboDine: Order & Dine receive live status notifications and step-by-step order progress tracking.' }
     ],
     ctaText: 'Explore Employee App',
     ctaLink: '/features/employee-mobile-app'
