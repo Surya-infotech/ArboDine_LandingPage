@@ -161,7 +161,7 @@ const DemoRequestModal = () => {
               onClick={handleClose}
               sx={{
                 bgcolor: 'var(--primary-color, #102A43)',
-                '&:hover': { bgcolor: 'var(--primary-dark, #016b01)' },
+                '&:hover': { bgcolor: 'var(--primary-dark, #0B1E30)' },
                 borderRadius: 2,
                 textTransform: 'none',
                 fontWeight: 600,
@@ -261,7 +261,7 @@ const DemoRequestModal = () => {
                 disabled={submitting}
                 sx={{
                   bgcolor: 'var(--primary-color, #102A43)',
-                  '&:hover': { bgcolor: 'var(--primary-dark, #016b01)' },
+                  '&:hover': { bgcolor: 'var(--primary-dark, #0B1E30)' },
                   borderRadius: 2,
                   textTransform: 'none',
                   fontWeight: 600,

@@ -1,5 +1,5 @@
 .app-downloads-section {
-  background: linear-gradient(140deg, #f4fdf4 0%, #ffffff 45%, #F7F5EF 100%);
+  background: linear-gradient(140deg, #F7F5EF 0%, #ffffff 45%, #F7F5EF 100%);
   padding: 80px 0;
 
   .app-downloads-header {
@@ -62,9 +62,9 @@
     gap: 18px;
     padding: 28px;
     border-radius: 20px;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(246, 254, 247, 0.95));
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(247, 245, 239, 0.95));
     border: 1px solid color-mix(in srgb, var(--primary-color) 12%, transparent);
-    box-shadow: 0 18px 36px rgba(13, 51, 20, 0.1);
+    box-shadow: 0 18px 36px rgba(16, 42, 67, 0.1);
     min-height: 280px;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 

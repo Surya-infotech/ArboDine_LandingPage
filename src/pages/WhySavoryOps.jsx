@@ -596,7 +596,7 @@ const WhySavoryOps = () => {
                   to="/pricing"
                   variant="contained"
                   sx={{
-                    background: '#22c55e',
+                    background: '#102A43',
                     color: '#ffffff',
                     fontWeight: 700,
                     borderRadius: '50px',

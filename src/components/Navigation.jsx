@@ -182,7 +182,7 @@ const Navigation = () => {
           path: '/solutions/restaurant-inventory-management',
           icon: <InventoryIcon fontSize="small" />,
           badge: 'Smart BOM',
-          badgeColor: '#0d9488'
+          badgeColor: '#102A43'
         },
         {
           text: '40+ Advanced Reports',

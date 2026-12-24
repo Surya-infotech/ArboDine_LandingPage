@@ -158,7 +158,7 @@ const FAQPage = () => {
             mt: 8,
             p: 4,
             borderRadius: 4,
-            background: 'linear-gradient(135deg, rgba(16, 42, 67, 0.12) 0%, rgba(85, 139, 75, 0.18) 100%)',
+            background: 'linear-gradient(135deg, rgba(16, 42, 67, 0.12) 0%, rgba(16, 42, 67, 0.18) 100%)',
             border: '1px solid rgba(16, 42, 67, 0.3)',
             textAlign: 'center'
           }}
@@ -178,13 +178,13 @@ const FAQPage = () => {
               sx={{
                 borderRadius: 50,
                 borderColor: '#0B1E30',
-                color: '#2e5924',
+                color: '#102A43',
                 px: 3,
                 py: 1.2,
                 textTransform: 'none',
                 fontWeight: 600,
                 '&:hover': {
-                  borderColor: '#3e6d33',
+                  borderColor: '#102A43',
                   background: 'rgba(16, 42, 67, 0.15)'
                 }
               }}
@@ -204,9 +204,9 @@ const FAQPage = () => {
                 py: 1.2,
                 textTransform: 'none',
                 fontWeight: 600,
-                boxShadow: '0 4px 14px rgba(85, 139, 75, 0.35)',
+                boxShadow: '0 4px 14px rgba(16, 42, 67, 0.35)',
                 '&:hover': {
-                  background: '#3e6d33'
+                  background: '#102A43'
                 }
               }}
             >

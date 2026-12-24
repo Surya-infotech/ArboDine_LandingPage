@@ -166,7 +166,7 @@
         0 8px 22px rgba(16, 42, 67, 0.42),
         0 2px 4px rgba(16, 42, 67, 0.2),
         inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
-      background: linear-gradient(135deg, #102A43 0%, #102A43 100%) !important;
+      background: linear-gradient(135deg, #102A43 0%, #1D4268 100%) !important;
 
       .cta-arrow {
         transform: translateX(3px);
@@ -204,7 +204,7 @@
     transition: all 0.2s ease !important;
 
     &:hover {
-      background: linear-gradient(135deg, #102A43 0%, #102A43 100%) !important;
+      background: linear-gradient(135deg, #102A43 0%, #1D4268 100%) !important;
       transform: translateY(-1px);
       box-shadow: 0 4px 12px rgba(16, 42, 67, 0.38) !important;
     }

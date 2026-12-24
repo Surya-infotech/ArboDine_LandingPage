@@ -77,14 +77,14 @@
       &:hover {
         background: rgba(16, 42, 67, 0.12);
         border-color: #102A43;
-        color: #2e5924;
+        color: #102A43;
       }
 
       &.active {
         background: #0B1E30;
         color: #ffffff;
         border-color: #0B1E30;
-        box-shadow: 0 4px 14px rgba(85, 139, 75, 0.35);
+        box-shadow: 0 4px 14px rgba(16, 42, 67, 0.35);
       }
     }
   }
@@ -591,7 +591,7 @@
 
   // Stat Highlights Row
   .article-stats-bar {
-    background: #f0fdf4;
+    background: #F7F5EF;
     border: 1px solid #D8E2EC;
     border-radius: 16px;
     padding: 1.75rem;
@@ -697,13 +697,13 @@
             &:hover {
               color: var(--primary-color, #102A43);
               border-color: var(--primary-color, #102A43);
-              background: #f0fdf4;
+              background: #F7F5EF;
             }
           }
         }
 
         &.sidebar-cta {
-          background: linear-gradient(135deg, #f0fdf4 0%, #F7F5EF 100%);
+          background: linear-gradient(135deg, #F7F5EF 0%, #F7F5EF 100%);
           border-color: #DFC48C;
 
           h4 {
@@ -847,7 +847,7 @@
 
         // Callout Box (Definition / Highlight)
         .article-callout-box {
-          background: #f0fdf4;
+          background: #F7F5EF;
           border-left: 4px solid var(--primary-color, #102A43);
           border-radius: 0 12px 12px 0;
           padding: 1.5rem 1.75rem;
@@ -914,7 +914,7 @@
                 }
 
                 &:hover {
-                  background: #f0fdf4;
+                  background: #F7F5EF;
                 }
 
                 &:last-child {
