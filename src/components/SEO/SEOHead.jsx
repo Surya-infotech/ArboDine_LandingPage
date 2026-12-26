@@ -22,12 +22,12 @@ const SEOHead = ({
 }) => {
   const location = useLocation();
   const { language } = useLanguage();
-  const currentUrl = canonicalUrl || `https://website.savoryops.com${location.pathname.toLowerCase()}`;
+  const currentUrl = canonicalUrl || `https://arbodine.com${location.pathname.toLowerCase()}`;
   const resolvedOgImage = ogImage
     ? ogImage.startsWith('http')
       ? ogImage
-      : `https://website.savoryops.com${ogImage.startsWith('/') ? '' : '/'}${ogImage}`
-    : 'https://website.savoryops.com/Web_Logo.png';
+      : `https://arbodine.com${ogImage.startsWith('/') ? '' : '/'}${ogImage}`
+    : 'https://arbodine.com/Web_Logo.png';
 
   useEffect(() => {
     // Determine active language data
@@ -145,16 +145,16 @@ const SEOHead = ({
           'url': 'https://www.linkedin.com/in/surajdholakiya',
           'sameAs': [
             'https://www.linkedin.com/in/surajdholakiya',
-            'https://website.savoryops.com/about-us'
+            'https://arbodine.com/about-us'
           ]
         },
         'publisher': {
           '@type': 'Organization',
           'name': 'ArboDine',
-          'url': 'https://website.savoryops.com',
+          'url': 'https://arbodine.com',
           'logo': {
             '@type': 'ImageObject',
-            'url': 'https://website.savoryops.com/logo.png',
+            'url': 'https://arbodine.com/logo.png',
             'width': '512',
             'height': '512'
           }
@@ -175,7 +175,7 @@ const SEOHead = ({
         'alternateName': ['ArboDine SaaS', 'ArboDine Restaurant Management System', 'ArboDine POS'],
         'applicationCategory': 'RestaurantManagementApplication',
         'operatingSystem': 'Web, Cloud, iOS, Android',
-        'url': 'https://website.savoryops.com',
+        'url': 'https://arbodine.com',
         'image': resolvedOgImage,
         'description': resolvedDescription || 'Complete Restaurant Management System, Cloud POS, and Kitchen Display System SaaS platform.',
         'featureList': [
@@ -192,9 +192,9 @@ const SEOHead = ({
         ],
         'sameAs': [
           'https://reviews.capterra.com/products/new/cd4941f7-7adc-4ad9-8652-6766cd4e284d/',
-          'https://www.trustpilot.com/review/savoryops.com',
-          'https://www.linkedin.com/company/savoryops/',
-          'https://www.instagram.com/savoryops'
+          'https://www.trustpilot.com/review/arbodine.com',
+          'https://www.linkedin.com/company/arbodine/',
+          'https://www.instagram.com/arbodine'
         ],
         'offers': {
           '@type': 'Offer',
@@ -221,7 +221,7 @@ const SEOHead = ({
                 '@type': 'ListItem',
                 'position': 1,
                 'name': 'Home',
-                'item': 'https://website.savoryops.com/'
+                'item': 'https://arbodine.com/'
               },
               {
                 '@type': 'ListItem',
@@ -237,13 +237,13 @@ const SEOHead = ({
               '@type': 'ListItem',
               'position': 1,
               'name': 'Home',
-              'item': 'https://website.savoryops.com/'
+              'item': 'https://arbodine.com/'
             },
             {
               '@type': 'ListItem',
               'position': 2,
               'name': parentName,
-              'item': `https://website.savoryops.com/${pathSegments[0]}`
+              'item': `https://arbodine.com/${pathSegments[0]}`
             },
             {
               '@type': 'ListItem',
@@ -326,15 +326,15 @@ const SEOHead = ({
         'publisher': {
           '@type': 'Organization',
           'name': 'ArboDine',
-          'url': 'https://website.savoryops.com',
+          'url': 'https://arbodine.com',
           'logo': {
             '@type': 'ImageObject',
-            'url': 'https://website.savoryops.com/logo.png'
+            'url': 'https://arbodine.com/logo.png'
           }
         },
         'datePublished': '2025-08-15T00:00:00Z',
         'dateModified': '2026-09-11T00:00:00Z',
-        'mainEntityOfPage': 'https://website.savoryops.com/resources/food-cost-percentage-guide'
+        'mainEntityOfPage': 'https://arbodine.com/resources/food-cost-percentage-guide'
       });
 
       schemas.push({

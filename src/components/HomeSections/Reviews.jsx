@@ -64,7 +64,7 @@ const reviewPlatforms = [
     tagline: '100% Verified Community Feedback',
     description: 'Leave an authentic review about your day-to-day restaurant management experience with ArboDine.',
     highlight: '“Exceptional Customer Support & Fast Order Processing”',
-    url: 'https://www.trustpilot.com/review/savoryops.com',
+    url: 'https://www.trustpilot.com/review/arbodine.com',
     buttonText: 'Review on Trustpilot',
     badgeColor: '#00B67A',
     brandThemeClass: 'platform-trustpilot'
@@ -298,7 +298,7 @@ const Reviews = () => {
                   </a>
 
                   <a
-                    href="https://www.trustpilot.com/review/savoryops.com"
+                    href="https://www.trustpilot.com/review/arbodine.com"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="quick-btn trustpilot-btn"

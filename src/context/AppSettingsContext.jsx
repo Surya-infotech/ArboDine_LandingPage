@@ -4,7 +4,7 @@ const AppSettingsContext = createContext(null);
 
 const emptyGeneralSetting = {
   description: 'ArboDine is an all-in-one, cloud-based system to streamline multi-location restaurant operations.',
-  email: 'info@savoryops.com',
+  email: 'info@arbodine.com',
   phone: '+91 7621908664',
   version: '1.0.0',
   copyright: '@2026 All Rights reserved',

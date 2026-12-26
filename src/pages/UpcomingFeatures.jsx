@@ -277,7 +277,7 @@ const UpcomingFeatures = () => {
       <SEOHead
         title="Product Roadmap & Recently Shipped Features | ArboDine SaaS"
         description="Discover what's new in ArboDine v4.0: WhatsApp notifications, real-time push alerts, phone OTP login, payment gateways, and our upcoming AI and HRM roadmap."
-        canonicalUrl="https://website.savoryops.com/upcoming-features"
+        canonicalUrl="https://arbodine.com/upcoming-features"
         keywords={[
           "restaurant software roadmap",
           "recently shipped features",

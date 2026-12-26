@@ -1,4 +1,4 @@
-# Robots.txt for SavoryOps Landing Page
+# Robots.txt for ArboDine Landing Page
 User-agent: *
 Allow: /
 Allow: /rss.xml
@@ -23,4 +23,4 @@ User-agent: Applebot
 Allow: /
 
 # Directives
-Sitemap: https://website.savoryops.com/sitemap.xml
+Sitemap: https://arbodine.com/sitemap.xml

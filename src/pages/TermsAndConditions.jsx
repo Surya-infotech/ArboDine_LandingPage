@@ -39,7 +39,7 @@ const TermsAndConditions = () => {
       <SEOHead
         title={`Terms and Conditions | ${softwareName || 'ArboDine'} SaaS Restaurant OS`}
         description={`Read the official Terms and Conditions for ${softwareName || 'ArboDine'} SaaS platform. Review subscription terms, Razorpay payment gateway processing, merchant obligations, and data rights.`}
-        canonicalUrl="https://website.savoryops.com/terms-and-conditions"
+        canonicalUrl="https://arbodine.com/terms-and-conditions"
         keywords={[
           "ArboDine terms and conditions",
           "restaurant SaaS terms of service",
@@ -157,7 +157,7 @@ const TermsAndConditions = () => {
             <ul>
               <li><strong>Credential Confidentiality:</strong> You are solely responsible for maintaining the confidentiality of your account credentials, passwords, and two-factor authentication OTPs.</li>
               <li><strong>Authorized Staff Accounts:</strong> You are responsible for all activities and transactions performed under your master owner account and authorized staff sub-accounts (Managers, Cashiers, Waiters, Chefs).</li>
-              <li><strong>Prompt Notification:</strong> You agree to notify ArboDine immediately at <strong>info@savoryops.com</strong> upon discovering any unauthorized use or security breach of your account.</li>
+              <li><strong>Prompt Notification:</strong> You agree to notify ArboDine immediately at <strong>info@arbodine.com</strong> upon discovering any unauthorized use or security breach of your account.</li>
             </ul>
           </Box>
 
@@ -313,7 +313,7 @@ const TermsAndConditions = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              <strong>Merchant Cancellation:</strong> You may cancel your active subscription at any time directly through your Owner Web Portal account settings or by submitting a written request to <strong>info@savoryops.com</strong>. Upon cancellation, your access remains active until the end of your current paid billing cycle.
+              <strong>Merchant Cancellation:</strong> You may cancel your active subscription at any time directly through your Owner Web Portal account settings or by submitting a written request to <strong>info@arbodine.com</strong>. Upon cancellation, your access remains active until the end of your current paid billing cycle.
             </Typography>
             <Typography variant="body1" className="section-content">
               <strong>Suspension by ArboDine:</strong> We reserve the right to suspend or terminate your access immediately if: (i) you fail to pay overdue subscription fees after written notice; (ii) you breach our Acceptable Use Policy; or (iii) required by law, regulatory authority, or payment gateway fraud mandates.
@@ -374,7 +374,7 @@ const TermsAndConditions = () => {
                   <span className="card-title">Email Inquiries</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
-                  <strong>info@savoryops.com</strong><br />
+                  <strong>info@arbodine.com</strong><br />
                   Response within 24-48 business hours.
                 </Typography>
               </Box>

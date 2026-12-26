@@ -351,7 +351,7 @@ const DataDeletionPolicy = () => {
             </Typography>
             <ul>
               <li><strong>In-App Self-Service:</strong> Users can effortlessly initiate and complete account deletion directly within the mobile app.</li>
-              <li><strong>Public Web URL:</strong> Users can also request deletion without needing to reinstall the app by visiting this publicly accessible URL (<strong>https://website.savoryops.com/data-deletion-policy</strong>).</li>
+              <li><strong>Public Web URL:</strong> Users can also request deletion without needing to reinstall the app by visiting this publicly accessible URL (<strong>https://arbodine.com/data-deletion-policy</strong>).</li>
               <li><strong>No Penalties:</strong> There are no cancellation fees, penalty charges, or artificial cooling-off delays imposed for exercising your right to account deletion.</li>
             </ul>
           </Box>
@@ -376,7 +376,7 @@ const DataDeletionPolicy = () => {
                 <SecurityIcon className="contact-icon" />
                 <Box className="contact-label">Security &amp; Support</Box>
                 <Box className="contact-value">
-                  <a href="mailto:info@savoryops.com">info@savoryops.com</a>
+                  <a href="mailto:info@arbodine.com">info@arbodine.com</a>
                 </Box>
                 <Box className="contact-desc">Helpdesk and account troubleshooting</Box>
               </Box>

@@ -515,7 +515,7 @@ const OwnerLogin = () => {
         <SEOHead
             title={`Sign In | ${softwareName} Cloud POS & Restaurant OS`}
             description={`Sign in to ${softwareName} Cloud Management Portal. Access your restaurant POS billing, kitchen orders, inventory, staff shifts, and branch analytics.`}
-            canonicalUrl="https://website.savoryops.com/signin"
+            canonicalUrl="https://arbodine.com/signin"
             keywords={[
                 "ArboDine signin",
                 "restaurant POS login",
