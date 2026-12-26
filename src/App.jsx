@@ -24,7 +24,7 @@ const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
 const TermsAndConditions = lazy(() => import('./pages/TermsAndConditions'));
 const RefundPolicy = lazy(() => import('./pages/RefundPolicy'));
 const UpcomingFeatures = lazy(() => import('./pages/UpcomingFeatures'));
-const WhySavoryOps = lazy(() => import('./pages/WhySavoryOps'));
+const WhyArboDine = lazy(() => import('./pages/WhyArboDine'));
 const BlogPage = lazy(() => import('./pages/BlogPage'));
 const BlogDetailPage = lazy(() => import('./pages/BlogDetailPage'));
 const SEOLandingPage = lazy(() => import('./pages/seo/SEOLandingPage'));
@@ -109,8 +109,8 @@ const AppContent = () => {
           <Route path="/" element={<Home />} />
           <Route path="/features" element={<FeaturesPage />} />
           <Route path="/features/:featureId" element={<FeatureDetailPage />} />
-          <Route path="/why-savoryops" element={<WhySavoryOps />} />
-          <Route path="/why-us" element={<WhySavoryOps />} />
+          <Route path="/why-arbodine" element={<WhyArboDine />} />
+          <Route path="/why-us" element={<WhyArboDine />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/partnership" element={<Navigate to="/" replace />} />
           <Route path="/partners" element={<Navigate to="/" replace />} />

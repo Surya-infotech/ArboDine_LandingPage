@@ -1,7 +1,7 @@
 // Why ArboDine Page Styles
 // Modern, premium, responsive styling for ArboDine benefits and competitor comparison
 
-.why-savoryops-page {
+.why-arbodine-page {
   background:
     radial-gradient(circle at 10% 8%, rgba(59, 130, 246, 0.06), transparent 30%),
     radial-gradient(circle at 90% 12%, rgba(16, 42, 67, 0.08), transparent 32%),
@@ -167,7 +167,7 @@
   }
 }
 
-.why-savoryops-page {
+.why-arbodine-page {
 
   // Section Headers Common
   .section-badge-header {
@@ -418,7 +418,7 @@
             text-transform: uppercase;
             letter-spacing: 0.04em;
 
-            &.savoryops-column-header {
+            &.arbodine-column-header {
               background: linear-gradient(180deg, rgba(16, 42, 67, 0.15), rgba(16, 42, 67, 0.05));
               color: var(--primary-color);
               border-left: 2px solid rgba(16, 42, 67, 0.3);
@@ -474,7 +474,7 @@
                 }
               }
 
-              &.savoryops-data-cell {
+              &.arbodine-data-cell {
                 background: rgba(16, 42, 67, 0.03);
                 border-left: 2px solid rgba(16, 42, 67, 0.2);
                 border-right: 2px solid rgba(16, 42, 67, 0.2);
@@ -706,7 +706,7 @@
   }
 }
 
-// Final Call to Action (Shared across WhySavoryOps, AboutUs, Blog, etc.)
+// Final Call to Action (Shared across WhyArboDine, AboutUs, Blog, etc.)
 .why-final-cta {
   padding: 60px 0 20px 0;
 

@@ -17,7 +17,7 @@ import {
 import { faqsData } from '../../data/faqsData';
 
 const HomeFAQ = () => {
-  const [expanded, setExpanded] = useState('what-is-savoryops');
+  const [expanded, setExpanded] = useState('what-is-arbodine');
 
   const handleChange = (panel) => (_, isExpanded) => {
     setExpanded(isExpanded ? panel : false);

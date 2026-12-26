@@ -36,7 +36,7 @@ import {
 import SEOHead from '../components/SEO/SEOHead';
 import { useAppSettings } from '../context/AppSettingsContext.jsx';
 
-const WhySavoryOps = () => {
+const WhyArboDine = () => {
   const { softwareName } = useAppSettings();
   const name = softwareName || 'ArboDine';
 
@@ -181,7 +181,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Hardware Flexibility (BYOD)',
       hint: 'Run on existing iPads, Android tablets, Windows PCs, or POS hardware',
-      savoryops: '100% BYOD (Zero Hardware Lock-in)',
+      arbodine: '100% BYOD (Zero Hardware Lock-in)',
       toast: 'Proprietary Toast Hardware Only',
       square: 'Proprietary Square Hardware Preferred',
       legacy: 'Expensive Proprietary Terminals ($2K+)'
@@ -189,7 +189,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Ingredient BOM Inventory',
       hint: 'Gram-level raw ingredient tracking per recipe & modifier',
-      savoryops: 'Included Standard (Gram-Level BOM)',
+      arbodine: 'Included Standard (Gram-Level BOM)',
       toast: 'Paid Add-on (Toast xtraCHEF $$$)',
       square: 'Basic Item-Level Only',
       legacy: 'Complex 3rd-party ERP integration needed'
@@ -197,7 +197,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Pure Cloud Architecture',
       hint: 'Real-time synchronization across all counters and devices',
-      savoryops: 'Ultra-Fast Real-Time Cloud Engine',
+      arbodine: 'Ultra-Fast Real-Time Cloud Engine',
       toast: 'Heavy proprietary terminal hardware',
       square: 'Cloud-only with frequent rate limits',
       legacy: 'Local server dependent (crashes often)'
@@ -205,7 +205,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Multi-Branch HQ Management',
       hint: 'Central menu pushes & branch-wise analytics in one view',
-      savoryops: 'Unified Multi-Tenant Headquarters',
+      arbodine: 'Unified Multi-Tenant Headquarters',
       toast: 'Complex multi-account switching',
       square: 'Separate account fees per location',
       legacy: 'Manual batch data syncing'
@@ -213,7 +213,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Dedicated Restaurant Website',
       hint: 'Independent white-label web ordering storefront & custom domain per restaurant',
-      savoryops: 'Included Standard (White-Label Storefront)',
+      arbodine: 'Included Standard (White-Label Storefront)',
       toast: 'Basic Toast Online Ordering Page',
       square: 'Square Online Page (Branded Square)',
       legacy: 'Requires expensive custom web development'
@@ -221,7 +221,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Pricing Transparency',
       hint: 'No sneaky transaction rate markups or hidden fees',
-      savoryops: 'Flat, Honest SaaS (Zero Processing Markup)',
+      arbodine: 'Flat, Honest SaaS (Zero Processing Markup)',
       toast: 'Forced payment processing rates (2.9%+)',
       square: 'High per-transaction fees (2.6% + 10¢)',
       legacy: 'Hefty upfront license + expensive AMC'
@@ -229,7 +229,7 @@ const WhySavoryOps = () => {
     {
       feature: '24/7 Dedicated Support',
       hint: 'Live WhatsApp, phone, and chat with restaurant specialists',
-      savoryops: '24/7 Live Support (<2 min response)',
+      arbodine: '24/7 Live Support (<2 min response)',
       toast: 'Tiered phone support / slow during rush',
       square: 'Online community & business hours only',
       legacy: 'Expensive on-site technician callouts'
@@ -237,7 +237,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Free White-Glove Onboarding',
       hint: 'Complete menu, recipe BOM, and staff data migration',
-      savoryops: 'Done For You in 24 Hours (Free)',
+      arbodine: 'Done For You in 24 Hours (Free)',
       toast: '$500+ Implementation Fee',
       square: 'Self-serve setup only',
       legacy: 'Weeks of manual configuration'
@@ -245,7 +245,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Expense, Finance & Live P&L',
       hint: 'Categorized overhead tracking and automated Profit & Loss calculation',
-      savoryops: 'Included Standard (Live P&L & Expenses)',
+      arbodine: 'Included Standard (Live P&L & Expenses)',
       toast: 'Requires 3rd-party QuickBooks/xtraCHEF ($$$)',
       square: 'Basic external integration only',
       legacy: 'Separate desktop accounting software needed'
@@ -253,7 +253,7 @@ const WhySavoryOps = () => {
     {
       feature: '40+ Business Intelligence Reports',
       hint: 'Sales, Loyalty, Gift Cards, Cashback, Gateway, Cancellations, Reservations & Stock Ledger',
-      savoryops: '40+ Reports Organized in Central Hub',
+      arbodine: '40+ Reports Organized in Central Hub',
       toast: 'Standard sales reporting only',
       square: 'Basic summary charts',
       legacy: 'Static daily close printouts'
@@ -261,7 +261,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Arabic & Multi-Language RTL',
       hint: '18 global languages with native Arabic & Farsi Right-to-Left (RTL) alignment',
-      savoryops: '18 Languages (Arabic & Farsi RTL)',
+      arbodine: '18 Languages (Arabic & Farsi RTL)',
       toast: 'No Arabic / RTL support',
       square: 'English & Spanish only',
       legacy: 'English single-language only'
@@ -269,7 +269,7 @@ const WhySavoryOps = () => {
     {
       feature: 'Continuous Cloud Updates',
       hint: 'Weekly feature releases, performance boosts & tax compliance',
-      savoryops: 'Free Automated Weekly Updates',
+      arbodine: 'Free Automated Weekly Updates',
       toast: 'Automatic, but feature upgrades cost extra',
       square: 'Periodic updates',
       legacy: 'Paid version upgrades ($1,000+)'
@@ -336,7 +336,7 @@ const WhySavoryOps = () => {
   ];
 
   return (
-    <Box className="why-savoryops-page">
+    <Box className="why-arbodine-page">
       <SEOHead
         title={`Why ${name}? — Best Restaurant POS & Kitchen Management Solution`}
         description={`Discover why top restaurant operators switch to ${name}. Compare features, ingredient-level inventory, 24/7 live support, and zero hardware lock-in vs Toast, Square, and Legacy POS.`}
@@ -384,7 +384,7 @@ const WhySavoryOps = () => {
             </Button>
             <Button
               type="button"
-              onClick={() => openDemoRequestModal('why_savoryops_hero')}
+              onClick={() => openDemoRequestModal('why_arbodine_hero')}
               variant="outlined"
               className="hero-secondary-btn"
             >
@@ -480,7 +480,7 @@ const WhySavoryOps = () => {
                 <thead>
                   <tr>
                     <th style={{ width: '28%' }}>Feature / Operational Capability</th>
-                    <th className="savoryops-column-header" style={{ width: '26%' }}>
+                    <th className="arbodine-column-header" style={{ width: '26%' }}>
                       {name}
                       <span className="winner-badge">OUR SOFTWARE</span>
                     </th>
@@ -502,10 +502,10 @@ const WhySavoryOps = () => {
                         {row.feature}
                         <span className="feature-subtitle-hint">{row.hint}</span>
                       </td>
-                      <td className="savoryops-data-cell">
+                      <td className="arbodine-data-cell">
                         <span className="check-yes">
                           <CheckCircleIcon sx={{ fontSize: 18 }} />
-                          {row.savoryops}
+                          {row.arbodine}
                         </span>
                       </td>
                       <td className="competitor-data-cell">
@@ -696,7 +696,7 @@ const WhySavoryOps = () => {
               </Button>
               <Button
                 type="button"
-                onClick={() => openDemoRequestModal('why_savoryops_cta')}
+                onClick={() => openDemoRequestModal('why_arbodine_cta')}
                 variant="outlined"
                 className="btn-outline-white"
               >
@@ -710,4 +710,4 @@ const WhySavoryOps = () => {
   );
 };
 
-export default WhySavoryOps;
+export default WhyArboDine;

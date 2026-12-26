@@ -1,6 +1,6 @@
 export const faqsData = [
   {
-    id: 'what-is-savoryops',
+    id: 'what-is-arbodine',
     category: 'General',
     question: 'What is ArboDine?',
     shortAnswer: 'ArboDine is a complete cloud-based Restaurant Operating System (OS) and Point of Sale (POS) software engine engineered for restaurants, cafes, QSRs, bars, and multi-branch food enterprises.',
