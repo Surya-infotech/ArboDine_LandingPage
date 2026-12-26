@@ -11,7 +11,7 @@ const appLinks = [
     name: 'ArboDine: Order & Dine',
     description:
       'Empower diners with v4.0.3 mobile ordering: browse dynamic homepage showcases, customize time-gated combo & unlimited deals, scan table QRs with 1-tap Call Waiter assistance, sign in via phone SMS OTP, and track live kitchen progress.',
-    href: 'https://play.google.com/store/apps/details?id=com.savoryops',
+    href: 'https://play.google.com/store/apps/details?id=com.arbodine.app',
     logo: '/logo.png',
     highlights: ['v4.0.3 Live', 'Phone + SMS OTP', 'QR Call Waiter', 'Dynamic Showcases', 'Time-Gated Deals', 'Branch Hours Sync', 'Real-Time Push Alerts']
   },
@@ -20,7 +20,7 @@ const appLinks = [
     name: 'ArboDine Crew: POS & Staff',
     description:
       'Turn any tablet or phone into a high-speed mobile terminal with v4.0.3: 6 dynamically morphing roles, Cashier Register Shift Bar (Open/Close, Cash In/Out & Z-Reports), live Waiter Call alert banners, operating hours banners, and SMS OTP login.',
-    href: 'https://play.google.com/store/apps/details?id=com.savoryops.employeeapp',
+    href: 'https://play.google.com/store/apps/details?id=com.arbodine.crew',
     logo: '/Employee_Logo.png',
     highlights: ['v4.0.3 Live', '6 Adaptive Roles', 'Cashier Shift & Z-Report', 'Waiter Call Alerts', 'Operating Hours Banner', 'Instant KOT Dispatch', 'Live Push Alerts']
   }
