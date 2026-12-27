@@ -16,7 +16,7 @@ const SEOHead = ({
   canonicalUrl,
   ogImage = '/Web_Logo.png',
   schemaType = 'SoftwareApplication',
-  authorName = 'Suraj Dholakiya',
+  authorName = 'Vidya Gupta',
   datePublished,
   dateModified
 }) => {
@@ -140,13 +140,9 @@ const SEOHead = ({
         'image': resolvedOgImage,
         'author': {
           '@type': 'Person',
-          'name': authorName || 'Suraj Dholakiya',
-          'jobTitle': 'Founder & Software Engineer',
-          'url': 'https://www.linkedin.com/in/surajdholakiya',
-          'sameAs': [
-            'https://www.linkedin.com/in/surajdholakiya',
-            'https://arbodine.com/about-us'
-          ]
+          'name': authorName || 'Vidya Gupta',
+          'jobTitle': 'Founder & CEO',
+          'url': 'https://arbodine.com/about-us'
         },
         'publisher': {
           '@type': 'Organization',
@@ -319,9 +315,9 @@ const SEOHead = ({
         'description': 'Complete operational guide to restaurant food cost percentage calculation, period COGS equations, plate costing, and QSR benchmarks.',
         'author': {
           '@type': 'Person',
-          'name': 'Suraj Dholakiya',
-          'jobTitle': 'Founder & Software Engineer',
-          'url': 'https://www.linkedin.com/in/surajdholakiya'
+          'name': 'Vidya Gupta',
+          'jobTitle': 'Founder & CEO',
+          'url': 'https://arbodine.com/about-us'
         },
         'publisher': {
           '@type': 'Organization',

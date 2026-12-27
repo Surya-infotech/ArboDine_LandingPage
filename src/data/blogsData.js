@@ -8,9 +8,8 @@ export const BLOG_CATEGORIES = [
 ];
 
 const FOUNDER_AUTHOR = {
-  name: 'Suraj Dholakiya',
-  role: 'Founder at ArboDine',
-  bio: 'Founder and architect of ArboDine. Dedicated to empowering restaurateurs and multi-branch operators with modern cloud technology, automated inventory controls, and intelligent kitchen workflows.'
+  name: 'Vidya Gupta',
+  role: 'Founder & CEO'
 };
 
 export const BLOG_POSTS = [
@@ -56,7 +55,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "If you cannot measure every gram of beef and every carton of heavy cream entering your walk-in cooler, you are quietly giving away your net profits at the back door.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -141,7 +140,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "A paper ticket can tell a cook what to make, but it cannot tell a kitchen team how to orchestrate service.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -220,7 +219,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Relying on a local server in 2025 is like navigating cross-country with a paper road atlas when everyone else has live GPS with real-time traffic updates.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -299,7 +298,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Systems and visibility must replace personal physical oversight if you intend to scale past a single location.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -378,7 +377,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "When a guest sees an artisanal cocktail garnished with fresh rosemary in crisp high definition, their desire to order increases exponentially compared to black ink on paper.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -457,7 +456,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Modern hospitality demands agility. A cloud-native platform frees operators from back-office server hardware, delivering real-time visibility from anywhere in the world.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -543,7 +542,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Every minute a server spends queuing behind a stationary terminal is a minute they are not selling wine, checking on guests, or turning tables. Tableside technology returns staff to hospitality.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -628,7 +627,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Never confuse sales volume with net profit. You cannot pay payroll with percentages; you pay your bills with contribution dollars left in the bank at the end of the night.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -711,7 +710,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Scalability requires centralization. If opening your fifth branch requires five times more administrative headache, your operational software is holding your brand back.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -816,7 +815,7 @@ export const BLOG_POSTS = [
         },
         quote: {
           text: 'A well-designed KOT system is not just an order slip; it is the central nervous system coordinating culinary timing between cashier, pass expediter, and prep line.',
-          author: 'Suraj Dholakiya, Founder at ArboDine'
+          author: 'Vidya Gupta, Founder & CEO'
         }
       },
       {
@@ -1013,7 +1012,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "When a POS vendor holds your hardware and payment processor hostage, you are no longer a customer; you are trapped. Independent restaurateurs deserve open technology.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -1097,7 +1096,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "You do not build wealth in restaurants by selling more burgers at a loss; you build wealth by mastering the penny-level margin of every ingredient that crosses your cook line.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -1186,7 +1185,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Treat your walk-in cooler with the same security and precision you treat your cash register. Dollars of ribeye and cases of olive oil are cash sitting on refrigerated shelves.",
-          author: "Suraj Dholakiya, Founder at ArboDine"
+          author: "Vidya Gupta, Founder & CEO"
         }
       },
       {
@@ -1287,7 +1286,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: 'Trust is essential in hospitality, but operational systems cannot run on blind faith alone. Verifiable, immutable digital POS audit logs protect your honest employees and safeguard your hard-earned restaurant margins.',
-          author: 'Suraj Dholakiya, Founder at ArboDine'
+          author: 'Vidya Gupta, Founder & CEO'
         }
       },
       {
@@ -1416,7 +1415,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: 'Faster table turnover is not about rushing your patrons; it is about eliminating operational dead time—the 10 minutes spent waiting for orders to reach the kitchen and the 12 minutes spent waiting for the bill.',
-          author: 'Suraj Dholakiya, Founder at ArboDine'
+          author: 'Vidya Gupta, Founder & CEO'
         }
       },
       {
@@ -1552,7 +1551,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: 'Scalability without centralized operational visibility is an illusion. You cannot grow a multi-branch restaurant brand if every new store multiplies your administrative chaos. Enterprise software must bring clarity to chaos.',
-          author: 'Suraj Dholakiya, Founder at ArboDine'
+          author: 'Vidya Gupta, Founder & CEO'
         }
       },
       {

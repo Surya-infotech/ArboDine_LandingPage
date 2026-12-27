@@ -3,7 +3,6 @@ import { useParams, Link } from 'react-router-dom';
 import DOMPurify from 'dompurify';
 import {
   Container,
-  Box,
   Typography,
   Button,
   IconButton,
@@ -43,6 +42,13 @@ const BlogDetailPage = () => {
 
   const post = getBlogPostBySlug(slug);
   const relatedPosts = post ? getRelatedBlogPosts(post.id, 3) : [];
+  const authorInitials = (post?.author?.name || 'Vidya Gupta')
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => w[0])
+    .join('')
+    .slice(0, 2)
+    .toUpperCase();
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -164,12 +170,12 @@ const BlogDetailPage = () => {
           <p className="article-subtitle">{post.subtitle}</p>
 
           <div className="article-meta-pill">
-            <div className="author-monogram">SD</div>
+            <div className="author-monogram">{authorInitials}</div>
             <div className="meta-author-group">
               <span className="meta-author-name">{post.author.name}</span>
               <span className="meta-founder-tag">
                 <VerifiedIcon sx={{ fontSize: 13, mr: 0.3 }} />
-                Founder
+                {post.author?.role || 'Founder & CEO'}
               </span>
             </div>
             <span className="meta-divider" />
@@ -440,37 +446,17 @@ const BlogDetailPage = () => {
             {/* Author Biography */}
             <div className="author-bio-card">
               <div className="bio-monogram-badge">
-                <span>SD</span>
+                <span>{authorInitials}</span>
               </div>
               <div className="bio-content">
                 <div className="bio-header-line">
                   <h4>About {post.author.name}</h4>
                   <span className="bio-founder-tag">
                     <VerifiedIcon sx={{ fontSize: 14, mr: 0.4 }} />
-                    Founder at ArboDine
+                    {post.author?.role || 'Founder & CEO'}
                   </span>
                 </div>
-                <p>
-                  {post.author.bio || 'Founder and architect of ArboDine. Dedicated to empowering restaurateurs and multi-branch operators with modern cloud technology, automated inventory controls, and intelligent kitchen workflows.'}
-                </p>
-                <Box sx={{ mt: 1.5 }}>
-                  <a
-                    href="https://www.linkedin.com/in/surajdholakiya"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '6px',
-                      color: 'var(--primary-color, #102A43)',
-                      fontWeight: 600,
-                      fontSize: '0.875rem',
-                      textDecoration: 'none'
-                    }}
-                  >
-                    <LinkedInIcon sx={{ fontSize: 18 }} /> Connect on LinkedIn
-                  </a>
-                </Box>
+                {post.author?.bio && <p>{post.author.bio}</p>}
               </div>
             </div>
           </main>
