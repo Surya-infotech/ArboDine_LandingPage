@@ -5,7 +5,6 @@ import PhoneInput, { isValidPhoneNumber, parsePhoneNumber } from "react-phone-nu
 import 'react-phone-number-input/style.css';
 import StorefrontIcon from '@mui/icons-material/Storefront';
 import BadgeIcon from '@mui/icons-material/Badge';
-import AdminPanelSettingsIcon from '@mui/icons-material/AdminPanelSettings';
 import { useLanguage } from '../../context/LanguageContext';
 import { getLanguageOptions } from '../../constants/languages';
 import { useAppSettings } from '../../context/AppSettingsContext.jsx';
@@ -28,7 +27,6 @@ const OwnerLogin = () => {
     const demoOwnerPassword = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_OWNER_PASSWORD : '';
     const demoManagerEmail = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_MANAGER_EMAIL : '';
     const demoManagerPassword = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_MANAGER_PASSWORD : '';
-    const superAdminUrl = import.meta.env.VITE_SUPERADMIN_URL;
     const [alertMessage, setAlertMessage] = useState("");
     const [isLanguageDropdownVisible, setLanguageDropdownVisible] = useState(false);
     const { language: selectedLanguage, translations, changeLanguage } = useLanguage();
@@ -207,10 +205,6 @@ const OwnerLogin = () => {
         setFormError('');
         setActiveDemoType('manager');
         await performLogin('manager', demoManagerEmail, demoManagerPassword);
-    };
-
-    const handleRedirectSuperAdmin = () => {
-        window.location.href = superAdminUrl;
     };
 
     // Forgot Password Handlers
@@ -947,17 +941,6 @@ const OwnerLogin = () => {
                                     )}
                                 </button>
                             )}
-                            <button
-                                type="button"
-                                id="demo-superadmin-button"
-                                className="demo-btn demo-superadmin-btn"
-                                onClick={handleRedirectSuperAdmin}
-                                disabled={isLoading}
-                                title={translations.demoSuperAdminTitle}
-                            >
-                                <AdminPanelSettingsIcon className="demo-btn-icon" />
-                                <span>{translations.demoSuperAdmin}</span>
-                            </button>
                         </div>
                     </div>
                 )}

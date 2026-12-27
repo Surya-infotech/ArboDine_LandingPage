@@ -448,12 +448,8 @@ body {
 
             .demo-buttons-grid {
                 display: grid;
-                grid-template-columns: 1fr 1fr;
+                grid-template-columns: 1fr;
                 gap: 10px;
-
-                @media (max-width: 420px) {
-                    grid-template-columns: 1fr;
-                }
             }
 
             .demo-btn {
@@ -521,24 +517,6 @@ body {
                         box-shadow: 0 4px 14px color-mix(in srgb, var(--primary-color, #102A43) 20%, transparent);
 
                         .demo-btn-icon {
-                            transform: scale(1.12);
-                        }
-                    }
-                }
-
-                &.demo-superadmin-btn {
-                    background: #f8fafc;
-                    color: #1e293b;
-                    border-color: #cbd5e1;
-
-                    &:hover {
-                        background: #f1f5f9;
-                        color: #0f172a;
-                        border-color: #94a3b8;
-                        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-
-                        .demo-btn-icon {
-                            color: #2563eb;
                             transform: scale(1.12);
                         }
                     }
