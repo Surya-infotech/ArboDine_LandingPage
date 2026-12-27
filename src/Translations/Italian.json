@@ -70,12 +70,9 @@
   "warning": "Avvertimento",
   "okgotit": "Ho capito",
   "demoOwner": "Demo Proprietario",
-  "demoManager": "Demo Gestore",
   "demoLogin": "Accesso Rapido Demo",
   "emailidplaceholder": "Inserisci il tuo ID e-mail",
   "demoOwnerNotConfigured": "Le credenziali del proprietario demo non sono configurate.",
-  "demoManagerNotConfigured": "Le credenziali del manager demo non sono configurate.",
-  "demoManagerTitle": "Accedi direttamente come responsabile del ristorante demo",
   "demoOwnerTitle": "Accedi direttamente come proprietario del ristorante demo",
   "close": "Chiudi",
   "passwordLengthRange": "La password deve essere di 8-14 caratteri"

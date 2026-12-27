@@ -505,8 +505,7 @@ body {
                     }
                 }
 
-                &.demo-owner-btn,
-                &.demo-manager-btn {
+                &.demo-owner-btn {
                     background: color-mix(in srgb, var(--primary-color, #102A43) 8%, #ffffff);
                     color: var(--primary-color, #102A43);
                     border-color: color-mix(in srgb, var(--primary-color, #102A43) 30%, transparent);

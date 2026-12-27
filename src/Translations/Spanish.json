@@ -70,12 +70,9 @@
   "warning": "Advertencia",
   "okgotit": "Entendido",
   "demoOwner": "Demo Propietario",
-  "demoManager": "Demo Gerente",
   "demoLogin": "Acceso de Demostración",
   "emailidplaceholder": "Ingrese su ID de correo electrónico",
   "demoOwnerNotConfigured": "Las credenciales del propietario de demostración no están configuradas.",
-  "demoManagerNotConfigured": "Las credenciales del gerente de demostración no están configuradas.",
-  "demoManagerTitle": "Iniciar sesión directamente como gerente de restaurante de demostración",
   "demoOwnerTitle": "Iniciar sesión directamente como propietario de restaurante de demostración",
   "close": "Cerrar",
   "passwordLengthRange": "La contraseña debe tener entre 8 y 14 caracteres"

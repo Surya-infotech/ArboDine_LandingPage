@@ -70,12 +70,9 @@
   "warning": "Avertissement",
   "okgotit": "D'accord, compris",
   "demoOwner": "Démo Propriétaire",
-  "demoManager": "Démo Responsable",
   "demoLogin": "Accès Démo Rapide",
   "emailidplaceholder": "Entrez votre identifiant e-mail",
   "demoOwnerNotConfigured": "Les identifiants du propriétaire de démonstration ne sont pas configurés.",
-  "demoManagerNotConfigured": "Les identifiants du responsable de démonstration ne sont pas configurés.",
-  "demoManagerTitle": "Se connecter directement en tant que responsable de restaurant de démonstration",
   "demoOwnerTitle": "Se connecter directement en tant que propriétaire de restaurant de démonstration",
   "close": "Fermer",
   "passwordLengthRange": "Le mot de passe doit contenir 8 à 14 caractères"

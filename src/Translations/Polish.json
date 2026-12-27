@@ -70,12 +70,9 @@
   "warning": "Ostrzeżenie",
   "okgotit": "Rozumiem",
   "demoOwner": "Demo Właściciel",
-  "demoManager": "Demo Menedżer",
   "demoLogin": "Szybki Dostęp Demo",
   "emailidplaceholder": "Wpisz swój identyfikator e-mail",
   "demoOwnerNotConfigured": "Dane uwierzytelniające właściciela wersji demonstracyjnej nie są skonfigurowane.",
-  "demoManagerNotConfigured": "Dane uwierzytelniające menedżera wersji demonstracyjnej nie są skonfigurowane.",
-  "demoManagerTitle": "Zaloguj się bezpośrednio jako kierownik restauracji demonstracyjnej",
   "demoOwnerTitle": "Zaloguj się bezpośrednio jako właściciel restauracji demonstracyjnej",
   "close": "Zamknij",
   "passwordLengthRange": "Hasło musi mieć 8–14 znaków"

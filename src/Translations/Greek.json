@@ -70,12 +70,9 @@
   "warning": "Προειδοποίηση",
   "okgotit": "Εντάξει, το κατάλαβα",
   "demoOwner": "Demo Ιδιοκτήτης",
-  "demoManager": "Demo Διαχειριστής",
   "demoLogin": "Γρήγορη Δοκιμαστική Πρόσβαση",
   "emailidplaceholder": "Εισαγάγετε το email σας",
   "demoOwnerNotConfigured": "Τα διαπιστευτήρια του Demo Ιδιοκτήτη δεν έχουν ρυθμιστεί.",
-  "demoManagerNotConfigured": "Τα διαπιστευτήρια του Demo Διαχειριστή δεν έχουν ρυθμιστεί.",
-  "demoManagerTitle": "Απευθείας σύνδεση ως Demo Υπεύθυνος Εστιατορίου",
   "demoOwnerTitle": "Απευθείας σύνδεση ως Demo Ιδιοκτήτης Εστιατορίου",
   "close": "Κλείσιμο",
   "passwordLengthRange": "Ο κωδικός πρέπει να είναι 8-14 χαρακτήρες"
