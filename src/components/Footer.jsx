@@ -421,6 +421,39 @@ const Footer = () => {
           </Box>
         </Box>
 
+        {/* Product Development & Commercial Partner Disclosure */}
+        <Box className="footer-partners-section">
+          <Box className="footer-partners-grid">
+            <Box className="footer-partner-card">
+              <Typography variant="caption" className="partner-card-label">
+                PRODUCT DEVELOPMENT : TECHNOLOGY &amp; PRODUCT DEVELOPMENT
+              </Typography>
+              <Typography variant="subtitle1" className="partner-card-title">
+                ARBORDY BUSINESS SOLUTIONS LLP
+              </Typography>
+              <Typography variant="body2" className="partner-card-subtitle">
+                Technology Development | Product Innovation | Platform Operations
+              </Typography>
+            </Box>
+
+            <Box className="footer-partner-card">
+              <Typography variant="caption" className="partner-card-label">
+                COMMERCIAL PARTNER: MARKETING, SALES &amp; CUSTOMER OPERATIONS
+              </Typography>
+              <Typography variant="subtitle1" className="partner-card-title">
+                M&amp;T BUSINESS SOLUTIONS Private Limited
+              </Typography>
+              <Typography variant="body2" className="partner-card-subtitle">
+                Marketing | Sales | Customer Acquisition | Customer Support
+              </Typography>
+            </Box>
+          </Box>
+
+          <Typography variant="body2" className="footer-partners-summary">
+            ARBORDY Business Solutions LLP develops and manages technology products and digital platforms, while M&amp;T Business Solutions Private Limited handles their marketing, sales, customer acquisition, and commercial operations.
+          </Typography>
+        </Box>
+
         <Divider className="footer-divider" />
 
         {/* Bottom Footer Bar */}
