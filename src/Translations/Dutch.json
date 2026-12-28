@@ -69,11 +69,7 @@
   "signinAsManager": "Inloggen als Manager",
   "warning": "Waarschuwing",
   "okgotit": "Begrepen",
-  "demoOwner": "Demo Eigenaar",
-  "demoLogin": "Snelle Demo Toegang",
   "emailidplaceholder": "Voer uw e-mailadres in",
-  "demoOwnerNotConfigured": "Demo-eigenaar inloggegevens zijn niet geconfigureerd.",
-  "demoOwnerTitle": "Direct inloggen als Demo Restaurant Eigenaar",
   "close": "Sluiten",
   "passwordLengthRange": "Wachtwoord moet 8-14 tekens lang zijn"
 }

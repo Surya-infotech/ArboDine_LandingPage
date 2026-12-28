@@ -69,11 +69,7 @@
   "signinAsManager": "Sign in as Manager",
   "warning": "Warning",
   "okgotit": "OK, Got It",
-  "demoOwner": "Demo Owner",
-  "demoLogin": "Quick Demo Access",
   "emailidplaceholder": "Enter your Email ID",
-  "demoOwnerNotConfigured": "Demo Owner credentials are not configured.",
-  "demoOwnerTitle": "Sign in directly as Demo Restaurant Owner",
   "close": "Close",
   "passwordLengthRange": "Password must be 8-14 characters"
 }

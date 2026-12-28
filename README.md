@@ -18,7 +18,6 @@ npm install
 - `VITE_HOST_URL` — Owner panel host (`arbodine.local` locally or `arbodine.net` in production)
 - `VITE_URL` — Sign-in URL
 - `VITE_AdminTOKEN_NAME` — Token storage key (`arbodineowner_token`)
-- `VITE_DEMO_OWNER_EMAIL` / `VITE_DEMO_OWNER_PASSWORD` — Optional Demo Owner quick-login credentials
 
 ## Scripts
 - `npm run dev` — Start Vite development server

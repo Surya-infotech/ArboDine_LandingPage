@@ -69,11 +69,7 @@
   "signinAsManager": "Entrar como Gerente",
   "warning": "Aviso",
   "okgotit": "Entendi",
-  "demoOwner": "Demo Proprietário",
-  "demoLogin": "Acesso Demo Rápido",
   "emailidplaceholder": "Digite seu ID de e-mail",
-  "demoOwnerNotConfigured": "As credenciais do proprietário de demonstração não estão configuradas.",
-  "demoOwnerTitle": "Entrar diretamente como proprietário de restaurante de demonstração",
   "close": "Fechar",
   "passwordLengthRange": "A senha deve ter de 8 a 14 caracteres"
 }

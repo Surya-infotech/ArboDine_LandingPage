@@ -69,11 +69,7 @@
   "signinAsManager": "تسجيل الدخول كمدير",
   "warning": "تحذير",
   "okgotit": "حسناً، فهمت",
-  "demoOwner": "تجربة المالك",
-  "demoLogin": "وصول تجريبي سريع",
   "emailidplaceholder": "أدخل معرف بريدك الإلكتروني",
-  "demoOwnerNotConfigured": "لم يتم تكوين بيانات اعتماد مالك العرض التجريبي.",
-  "demoOwnerTitle": "تسجيل الدخول مباشرة كمالك مطعم تجريبي",
   "close": "إغلاق",
   "passwordLengthRange": "يجب أن تكون كلمة المرور من 8 إلى 14 حرفًا"
 }

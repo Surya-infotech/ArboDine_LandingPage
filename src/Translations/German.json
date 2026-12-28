@@ -69,11 +69,7 @@
   "signinAsManager": "Als Manager anmelden",
   "warning": "Warnung",
   "okgotit": "Alles klar",
-  "demoOwner": "Demo Inhaber",
-  "demoLogin": "Schneller Demo-Zugang",
   "emailidplaceholder": "Geben Sie Ihre E-Mail-Adresse ein",
-  "demoOwnerNotConfigured": "Anmeldedaten für Demo-Inhaber sind nicht konfiguriert.",
-  "demoOwnerTitle": "Direkt als Demo-Restaurantinhaber anmelden",
   "close": "Schließen",
   "passwordLengthRange": "Das Passwort muss 8–14 Zeichen lang sein"
 }

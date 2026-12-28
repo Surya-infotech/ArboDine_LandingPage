@@ -69,11 +69,7 @@
   "signinAsManager": "Accedi come Gestore",
   "warning": "Avvertimento",
   "okgotit": "Ho capito",
-  "demoOwner": "Demo Proprietario",
-  "demoLogin": "Accesso Rapido Demo",
   "emailidplaceholder": "Inserisci il tuo ID e-mail",
-  "demoOwnerNotConfigured": "Le credenziali del proprietario demo non sono configurate.",
-  "demoOwnerTitle": "Accedi direttamente come proprietario del ristorante demo",
   "close": "Chiudi",
   "passwordLengthRange": "La password deve essere di 8-14 caratteri"
 }

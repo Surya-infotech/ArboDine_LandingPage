@@ -69,11 +69,7 @@
   "signinAsManager": "Se connecter en tant que Responsable",
   "warning": "Avertissement",
   "okgotit": "D'accord, compris",
-  "demoOwner": "Démo Propriétaire",
-  "demoLogin": "Accès Démo Rapide",
   "emailidplaceholder": "Entrez votre identifiant e-mail",
-  "demoOwnerNotConfigured": "Les identifiants du propriétaire de démonstration ne sont pas configurés.",
-  "demoOwnerTitle": "Se connecter directement en tant que propriétaire de restaurant de démonstration",
   "close": "Fermer",
   "passwordLengthRange": "Le mot de passe doit contenir 8 à 14 caractères"
 }
