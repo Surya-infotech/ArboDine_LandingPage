@@ -13,10 +13,17 @@ import ReceiptIcon from '@mui/icons-material/Receipt';
 import GavelIcon from '@mui/icons-material/Gavel';
 import SEOHead from '../components/SEO/SEOHead';
 import { useAppSettings } from '../context/AppSettingsContext.jsx';
+import { resolveCompanyContact } from '../utils/companyContact.js';
 
 const RefundPolicy = () => {
-  const { softwareName } = useAppSettings();
+  const { softwareName, generalSetting } = useAppSettings();
   const brand = softwareName || 'ArboDine';
+  const {
+    email: supportEmail,
+    phone: supportPhone,
+    entityName,
+    fullAddress,
+  } = resolveCompanyContact(generalSetting);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -61,8 +68,8 @@ const RefundPolicy = () => {
             Refund &amp; <span className="highlight">Cancellation Policy</span>
           </Typography>
           <Typography variant="body1" className="header-subtitle">
-            At {brand}, we are committed to transparent, fair, and seamless billing practices. 
-            This policy outlines how subscriptions are cancelled, when refunds apply, and our 
+            At {brand}, we are committed to transparent, fair, and seamless billing practices.
+            This policy outlines how subscriptions are cancelled, when refunds apply, and our
             guaranteed processing timelines via our authorized payment partner, Razorpay.
           </Typography>
 
@@ -126,7 +133,7 @@ const RefundPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              {brand} provides cloud-native Restaurant Management Software, Kitchen Display Systems (KDS), Waiter Mobile Apps, and Multi-Outlet Analytics on a Software-as-a-Service (&ldquo;SaaS&rdquo;) subscription model. 
+              {brand} provides cloud-native Restaurant Management Software, Kitchen Display Systems (KDS), Waiter Mobile Apps, and Multi-Outlet Analytics on a Software-as-a-Service (&ldquo;SaaS&rdquo;) subscription model.
             </Typography>
             <Typography variant="body1" className="section-content">
               We want every restaurateur to invest with absolute peace of mind. Therefore, we provide an upfront 14-day fully featured free trial, clear monthly/annual subscription cycles, self-service cancellation, and swift refund processing for accidental or duplicate transactions.
@@ -190,7 +197,7 @@ const RefundPolicy = () => {
             <Typography variant="body1" className="section-content">
               You maintain full autonomy over your subscription. You can cancel your {brand} subscription at any time without punitive exit fees:
             </Typography>
-            
+
             <Box className="policy-alert alert-info">
               <CancelOutlinedIcon className="alert-icon" />
               <Box className="alert-content">
@@ -199,7 +206,7 @@ const RefundPolicy = () => {
                 </Typography>
                 <Typography variant="body2">
                   <strong>Option A (Self-Service):</strong> Navigate to <em>Settings &rarr; Subscriptions &amp; Billing &rarr; Cancel Plan</em> in your {brand} web back-office dashboard.<br />
-                  <strong>Option B (Email Request):</strong> Send an email from your registered merchant email address to <strong>info@arbodine.com</strong> requesting cancellation.
+                  <strong>Option B (Email Request):</strong> Send an email from your registered merchant email address to <strong>{supportEmail}</strong> requesting cancellation.
                 </Typography>
               </Box>
             </Box>
@@ -332,7 +339,7 @@ const RefundPolicy = () => {
                   Guaranteed Refund Timelines
                 </Typography>
                 <Typography variant="body2">
-                  Once your refund request is reviewed and approved by the {brand} billing department (within 24–48 hours), the refund is submitted through the <strong>Razorpay Payment Gateway</strong>. 
+                  Once your refund request is reviewed and approved by the {brand} billing department (within 24–48 hours), the refund is submitted through the <strong>Razorpay Payment Gateway</strong>.
                   The funds will reflect back in your <strong>original payment source (bank account, credit/debit card, or UPI ID) within 5 to 7 business days</strong>, subject to your issuing bank's clearing schedule.
                 </Typography>
               </Box>
@@ -440,7 +447,13 @@ const RefundPolicy = () => {
                 <ContactSupportIcon className="contact-icon" />
                 <Box className="contact-label">Billing Desk</Box>
                 <Box className="contact-value">
-                  <a href="mailto:info@arbodine.com">info@arbodine.com</a>
+                  <a href={`mailto:${supportEmail}`}>{supportEmail}</a>
+                  {supportPhone ? (
+                    <>
+                      <br />
+                      <span>{supportPhone}</span>
+                    </>
+                  ) : null}
                 </Box>
                 <Box className="contact-desc">Invoicing, refund claims &amp; payment reconciliation</Box>
               </Box>
@@ -455,8 +468,8 @@ const RefundPolicy = () => {
               <Box className="contact-box">
                 <VerifiedUserIcon className="contact-icon" />
                 <Box className="contact-label">Registered Headquarters</Box>
-                <Box className="contact-value">ArboDine Technologies</Box>
-                <Box className="contact-desc">Surat, Gujarat, India</Box>
+                <Box className="contact-value">{entityName}</Box>
+                <Box className="contact-desc">{fullAddress}</Box>
               </Box>
             </Box>
           </Box>

@@ -10,6 +10,7 @@ import {
 import { Box, Button, Container, TextField, Typography } from '@mui/material';
 import SEOHead from '../components/SEO/SEOHead';
 import { useAppSettings } from '../context/AppSettingsContext.jsx';
+import { resolveCompanyContact } from '../utils/companyContact.js';
 import '../styles/pages/contact-us.scss';
 
 const MESSAGE_MAX_LENGTH = 1000;
@@ -92,32 +93,25 @@ const ContactUs = () => {
   };
 
   const contactCards = useMemo(() => {
-    const addressParts = [];
-    if (generalSetting.address) addressParts.push(generalSetting.address);
-    if (generalSetting.cityname) addressParts.push(generalSetting.cityname);
-    if (generalSetting.statename) addressParts.push(generalSetting.statename);
-    if (generalSetting.countryname) addressParts.push(generalSetting.countryname);
-    if (generalSetting.postalcode) addressParts.push(generalSetting.postalcode);
-    const addressLine =
-      addressParts.length > 0 ? addressParts.join(', ') : 'Surat, Gujarat, India';
+    const { email, phone, fullAddress } = resolveCompanyContact(generalSetting);
 
     return [
       {
         icon: <EmailIcon sx={{ fontSize: 24 }} />,
         title: 'Email',
-        value: generalSetting.email || '',
-        href: generalSetting.email ? `mailto:${generalSetting.email}` : '#',
+        value: email,
+        href: email ? `mailto:${email}` : '#',
       },
       {
         icon: <PhoneIcon sx={{ fontSize: 24 }} />,
         title: 'Phone',
-        value: generalSetting.phone || '',
-        href: generalSetting.phone ? `tel:${generalSetting.phone}` : '#',
+        value: phone,
+        href: phone ? `tel:${phone}` : '#',
       },
       {
         icon: <LocationIcon sx={{ fontSize: 24 }} />,
         title: 'Address',
-        value: addressLine,
+        value: fullAddress,
         href: '#',
       },
       {

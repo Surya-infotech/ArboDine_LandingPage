@@ -11,9 +11,18 @@ import InfoOutlinedIcon from '@mui/icons-material/InfoOutlined';
 import ContactSupportIcon from '@mui/icons-material/ContactSupport';
 import SEOHead from '../components/SEO/SEOHead';
 import { useAppSettings } from '../context/AppSettingsContext.jsx';
+import { resolveCompanyContact } from '../utils/companyContact.js';
 
 const TermsAndConditions = () => {
-  const { softwareName } = useAppSettings();
+  const { softwareName, generalSetting } = useAppSettings();
+  const {
+    email: supportEmail,
+    phone: supportPhone,
+    entityName,
+    address,
+    regionLabel,
+    postalCode,
+  } = resolveCompanyContact(generalSetting);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -157,7 +166,7 @@ const TermsAndConditions = () => {
             <ul>
               <li><strong>Credential Confidentiality:</strong> You are solely responsible for maintaining the confidentiality of your account credentials, passwords, and two-factor authentication OTPs.</li>
               <li><strong>Authorized Staff Accounts:</strong> You are responsible for all activities and transactions performed under your master owner account and authorized staff sub-accounts (Managers, Cashiers, Waiters, Chefs).</li>
-              <li><strong>Prompt Notification:</strong> You agree to notify ArboDine immediately at <strong>info@arbodine.com</strong> upon discovering any unauthorized use or security breach of your account.</li>
+              <li><strong>Prompt Notification:</strong> You agree to notify ArboDine immediately at <strong>{supportEmail}</strong> upon discovering any unauthorized use or security breach of your account.</li>
             </ul>
           </Box>
 
@@ -349,7 +358,7 @@ const TermsAndConditions = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              These Terms and Conditions shall be governed by and construed in accordance with the statutory laws of India, without regard to its conflict of law principles. Any legal suit, action, or proceeding arising out of or relating to these Terms or software services shall be subject to the exclusive jurisdiction of the competent courts in Surat, Gujarat, India.
+              These Terms and Conditions shall be governed by and construed in accordance with the statutory laws of India, without regard to its conflict of law principles. Any legal suit, action, or proceeding arising out of or relating to these Terms or software services shall be subject to the exclusive jurisdiction of the competent courts in {regionLabel}.
             </Typography>
           </Box>
 
@@ -371,10 +380,11 @@ const TermsAndConditions = () => {
               <Box className="feature-card">
                 <Box className="card-top">
                   <span className="card-badge">Support Desk</span>
-                  <span className="card-title">Email Inquiries</span>
+                  <span className="card-title">Email &amp; Phone Inquiries</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
-                  <strong>info@arbodine.com</strong><br />
+                  <strong>{supportEmail}</strong><br />
+                  {supportPhone}<br />
                   Response within 24-48 business hours.
                 </Typography>
               </Box>
@@ -385,9 +395,10 @@ const TermsAndConditions = () => {
                   <span className="card-title">Corporate Headquarters</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
-                  ArboDine SaaS Headquarters<br />
-                  Surat, Gujarat, India<br />
-                  Pin Code: 395004
+                  {entityName}<br />
+                  {address}<br />
+                  {regionLabel}<br />
+                  Pin Code: {postalCode}
                 </Typography>
               </Box>
 

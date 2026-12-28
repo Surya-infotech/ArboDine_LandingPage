@@ -11,8 +11,17 @@ import StorageIcon from '@mui/icons-material/Storage';
 import VerifiedUserIcon from '@mui/icons-material/VerifiedUser';
 import LocationOnIcon from '@mui/icons-material/LocationOn';
 import SEOHead from '../components/SEO/SEOHead';
+import { useAppSettings } from '../context/AppSettingsContext.jsx';
+import { resolveCompanyContact } from '../utils/companyContact.js';
 
 const DataDeletionPolicy = () => {
+  const { generalSetting } = useAppSettings();
+  const {
+    email: supportEmail,
+    phone: supportPhone,
+    entityName,
+    fullAddress,
+  } = resolveCompanyContact(generalSetting);
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
@@ -376,7 +385,13 @@ const DataDeletionPolicy = () => {
                 <SecurityIcon className="contact-icon" />
                 <Box className="contact-label">Security &amp; Support</Box>
                 <Box className="contact-value">
-                  <a href="mailto:info@arbodine.com">info@arbodine.com</a>
+                  <a href={`mailto:${supportEmail}`}>{supportEmail}</a>
+                  {supportPhone ? (
+                    <>
+                      <br />
+                      <span>{supportPhone}</span>
+                    </>
+                  ) : null}
                 </Box>
                 <Box className="contact-desc">Helpdesk and account troubleshooting</Box>
               </Box>
@@ -384,8 +399,8 @@ const DataDeletionPolicy = () => {
               <Box className="contact-box">
                 <LocationOnIcon className="contact-icon" />
                 <Box className="contact-label">Headquarters</Box>
-                <Box className="contact-value">ArboDine Technologies</Box>
-                <Box className="contact-desc">Surat, Gujarat, India</Box>
+                <Box className="contact-value">{entityName}</Box>
+                <Box className="contact-desc">{fullAddress}</Box>
               </Box>
             </Box>
           </Box>

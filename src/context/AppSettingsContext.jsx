@@ -1,19 +1,20 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
+import { DEFAULT_COMPANY_CONTACT } from '../utils/companyContact.js';
 
 const AppSettingsContext = createContext(null);
 
 const emptyGeneralSetting = {
   description: 'ArboDine is an all-in-one, cloud-based system to streamline multi-location restaurant operations.',
-  email: 'info@arbodine.com',
-  phone: '+91 7621908664',
+  email: DEFAULT_COMPANY_CONTACT.email,
+  phone: DEFAULT_COMPANY_CONTACT.phone,
   version: '1.0.0',
   copyright: '@2026 All Rights reserved',
-  maintainedby: 'ArboDine',
-  address: '',
-  cityname: 'Surat',
-  statename: 'Gujarat',
-  countryname: 'India',
-  postalcode: '394107',
+  maintainedby: DEFAULT_COMPANY_CONTACT.entityName,
+  address: DEFAULT_COMPANY_CONTACT.address,
+  cityname: DEFAULT_COMPANY_CONTACT.city,
+  statename: DEFAULT_COMPANY_CONTACT.state,
+  countryname: DEFAULT_COMPANY_CONTACT.country,
+  postalcode: DEFAULT_COMPANY_CONTACT.postalCode,
   softwarename: 'ArboDine',
 };
 
