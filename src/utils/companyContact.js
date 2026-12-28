@@ -1,7 +1,7 @@
 export const DEFAULT_COMPANY_CONTACT = {
   entityName: 'ARBORDY BUSINESS SOLUTIONS LLP',
   email: 'info@arbodine.com',
-  phone: '+91 8987190223',
+  phone: '+91 9028376829',
   address: 'Raghavendra Warehouse, Godown No 4, GAT Number 265, Kute Farm, Maher Sanstha Road, Manjri Khurd, Awalwadi',
   city: 'Pune',
   state: 'Maharashtra',
