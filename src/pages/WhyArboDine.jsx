@@ -596,12 +596,12 @@ const WhyArboDine = () => {
                   to="/pricing"
                   variant="contained"
                   sx={{
-                    background: '#102A43',
+                    background: '#9B4948',
                     color: '#ffffff',
                     fontWeight: 700,
                     borderRadius: '50px',
                     padding: '12px 28px',
-                    '&:hover': { background: '#102A43' }
+                    '&:hover': { background: '#9B4948' }
                   }}
                   endIcon={<ArrowForwardIcon />}
                 >

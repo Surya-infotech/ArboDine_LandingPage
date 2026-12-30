@@ -50,7 +50,7 @@ body {
 
             h2 {
                 text-align: center !important;
-                color: var(--primary-color, #102A43);
+                color: var(--primary-color, #9B4948);
                 font-size: 24px;
                 font-weight: 700;
                 letter-spacing: 0.2px;
@@ -504,7 +504,7 @@ body {
             h3 {
                 font-size: 20px;
                 font-weight: 700;
-                color: var(--primary-color, #102A43);
+                color: var(--primary-color, #9B4948);
                 margin: 0 0 6px 0;
             }
 
@@ -706,7 +706,7 @@ body {
                 .otp-phone-number {
                     font-size: 16px;
                     font-weight: 700;
-                    color: var(--primary-color, #102A43);
+                    color: var(--primary-color, #9B4948);
                     letter-spacing: 0.5px;
                 }
             }
@@ -769,7 +769,7 @@ body {
                     font-weight: 500;
 
                     .timer-count {
-                        color: var(--primary-color, #102A43);
+                        color: var(--primary-color, #9B4948);
                         font-weight: 700;
                     }
                 }
@@ -822,7 +822,7 @@ body {
                     }
 
                     &.valid {
-                        color: #102A43;
+                        color: #9B4948;
                         font-weight: 600;
                     }
 

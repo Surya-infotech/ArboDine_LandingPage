@@ -21,10 +21,10 @@ function setMetaThemeColor(hex) {
 
 /**
  * Applies default primary/secondary colors on first paint.
- * Uses static brand colors: #102A43 (Midnight Navy) and #C6A15B (Champagne Gold).
+ * Uses static brand colors: #9B4948 (Burgundy Rose) and #C6A15B (Champagne Gold).
  */
 export function applyCachedThemeColorsFromStorage() {
-  applyCssThemeColors('#102A43', '#C6A15B');
-  setMetaThemeColor('#102A43');
-  return { primary: '#102A43', secondary: '#C6A15B' };
+  applyCssThemeColors('#9B4948', '#C6A15B');
+  setMetaThemeColor('#9B4948');
+  return { primary: '#9B4948', secondary: '#C6A15B' };
 }

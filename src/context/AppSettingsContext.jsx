@@ -24,7 +24,7 @@ export const AppSettingsProvider = ({ children }) => {
   const [logoUrl, setLogoUrl] = useState('/logo.png');
   const [generalSetting, setGeneralSetting] = useState(emptyGeneralSetting);
   const [socialMedia, setSocialMedia] = useState([]);
-  const primaryColor = '#102A43';
+  const primaryColor = '#9B4948';
   const secondaryColor = '#C6A15B';
 
   useEffect(() => {

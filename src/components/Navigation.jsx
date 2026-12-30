@@ -122,7 +122,7 @@ const Navigation = () => {
           path: '/solutions/restaurant-pos-system',
           icon: <PosIcon fontSize="small" />,
           badge: 'Popular',
-          badgeColor: '#102A43'
+          badgeColor: '#9B4948'
         },
         {
           text: 'Kitchen Display System (KDS)',
@@ -182,7 +182,7 @@ const Navigation = () => {
           path: '/solutions/restaurant-inventory-management',
           icon: <InventoryIcon fontSize="small" />,
           badge: 'Smart BOM',
-          badgeColor: '#102A43'
+          badgeColor: '#9B4948'
         },
         {
           text: '40+ Advanced Reports',
@@ -196,7 +196,7 @@ const Navigation = () => {
           path: '/features/hrms-management',
           icon: <AssetIcon fontSize="small" />,
           badge: 'New',
-          badgeColor: '#102A43'
+          badgeColor: '#9B4948'
         },
         {
           text: 'Finance & Expense Control',
@@ -278,8 +278,8 @@ const Navigation = () => {
       description: 'Enterprise speed, open hardware & zero locked-in fees',
       path: '/why-arbodine',
       icon: <InfoOutlinedIcon fontSize="small" />,
-      iconColor: '#1D4268',
-      bgColor: 'rgba(16, 42, 67, 0.1)'
+      iconColor: '#B55F5E',
+      bgColor: 'rgba(155, 73, 72, 0.1)'
     },
     {
       title: 'Blog & Insights',
@@ -613,8 +613,8 @@ const Navigation = () => {
                   width: 8,
                   height: 8,
                   borderRadius: '50%',
-                  backgroundColor: '#102A43',
-                  boxShadow: '0 0 0 3px rgba(16, 42, 67, 0.2)'
+                  backgroundColor: '#9B4948',
+                  boxShadow: '0 0 0 3px rgba(155, 73, 72, 0.2)'
                 }}
               />
               <Typography sx={{ fontSize: '0.74rem', color: '#475569', fontWeight: 550 }}>
@@ -788,8 +788,8 @@ const Navigation = () => {
                   mt: 2.2,
                   p: '13px 18px',
                   borderRadius: '14px',
-                  background: 'linear-gradient(135deg, rgba(16, 42, 67, 0.08), rgba(59, 130, 246, 0.08))',
-                  border: '1px solid rgba(16, 42, 67, 0.2)',
+                  background: 'linear-gradient(135deg, rgba(155, 73, 72, 0.08), rgba(59, 130, 246, 0.08))',
+                  border: '1px solid rgba(155, 73, 72, 0.2)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
@@ -1487,14 +1487,14 @@ const Navigation = () => {
                 }}
                 endIcon={<ArrowForwardIcon sx={{ fontSize: 16 }} />}
                 sx={{
-                  background: 'linear-gradient(135deg, #1D4268 0%, #102A43 100%)',
+                  background: 'linear-gradient(135deg, #B55F5E 0%, #9B4948 100%)',
                   color: 'white',
                   fontWeight: 700,
                   width: '100%',
                   textTransform: 'none',
                   borderRadius: '9999px',
                   py: 1.2,
-                  boxShadow: '0 4px 14px rgba(16, 42, 67, 0.32)'
+                  boxShadow: '0 4px 14px rgba(155, 73, 72, 0.32)'
                 }}
               >
                 Start Free Trial

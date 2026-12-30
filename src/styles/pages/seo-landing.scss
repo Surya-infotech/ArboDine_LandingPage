@@ -221,7 +221,7 @@
 
       .check-icon {
         font-size: 1.7rem;
-        color: var(--primary-color, #102A43);
+        color: var(--primary-color, #9B4948);
         margin-bottom: 12px;
       }
 
@@ -281,8 +281,8 @@
       .feature-badge {
         align-self: flex-start;
         margin-bottom: 14px;
-        background: rgba(16, 42, 67, 0.12);
-        color: #102A43;
+        background: rgba(155, 73, 72, 0.12);
+        color: #9B4948;
         font-weight: 700;
         font-size: 0.75rem;
       }
@@ -320,7 +320,7 @@
 
           .bullet-icon {
             font-size: 1.15rem;
-            color: var(--primary-color, #102A43);
+            color: var(--primary-color, #9B4948);
             flex-shrink: 0;
             margin-top: 2px;
           }
@@ -358,9 +358,9 @@
         display: inline-block;
         font-size: 1.6rem;
         font-weight: 900;
-        color: var(--primary-color, #102A43);
+        color: var(--primary-color, #9B4948);
         margin-bottom: 12px;
-        background: rgba(16, 42, 67, 0.12);
+        background: rgba(155, 73, 72, 0.12);
         padding: 4px 14px;
         border-radius: 10px;
       }
@@ -455,9 +455,9 @@
       }
 
       .highlight-col {
-        background: rgba(16, 42, 67, 0.1);
+        background: rgba(155, 73, 72, 0.1);
         font-weight: 700;
-        color: #102A43;
+        color: #9B4948;
       }
     }
   }
@@ -502,8 +502,8 @@
       }
 
       &.Mui-expanded {
-        border-color: var(--primary-color, #102A43) !important;
-        box-shadow: 0 4px 14px rgba(16, 42, 67, 0.15) !important;
+        border-color: var(--primary-color, #9B4948) !important;
+        box-shadow: 0 4px 14px rgba(155, 73, 72, 0.15) !important;
       }
 
       .faq-summary {
@@ -573,7 +573,7 @@
 
       &:hover {
         transform: translateY(-3px);
-        border-color: var(--primary-color, #102A43);
+        border-color: var(--primary-color, #9B4948);
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
 
         .related-link-text {
@@ -599,7 +599,7 @@
       .related-link-text {
         font-size: 0.88rem;
         font-weight: 700;
-        color: var(--primary-color, #102A43);
+        color: var(--primary-color, #9B4948);
         display: inline-flex;
         align-items: center;
         gap: 4px;

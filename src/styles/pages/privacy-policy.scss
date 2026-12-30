@@ -29,7 +29,7 @@
     background: #ffffff;
     padding: 3.5rem 2rem 3rem;
     border-radius: 1.25rem;
-    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 12px rgba(16, 42, 67, 0.06);
+    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 12px rgba(155, 73, 72, 0.06);
     border: 1px solid rgba(226, 232, 240, 0.8);
     position: relative;
     overflow: hidden;
@@ -41,21 +41,21 @@
       left: 0;
       right: 0;
       height: 5px;
-      background: linear-gradient(90deg, #102A43 0%, #1D4268 40%, #0B1E30 70%, #102A43 100%);
+      background: linear-gradient(90deg, #9B4948 0%, #B55F5E 40%, #743332 70%, #9B4948 100%);
     }
 
     .header-badge {
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: rgba(16, 42, 67, 0.1);
-      color: #0B1E30;
+      background: rgba(155, 73, 72, 0.1);
+      color: #743332;
       font-size: 0.85rem;
       font-weight: 600;
       padding: 0.4rem 1.1rem;
       border-radius: 9999px;
       margin-bottom: 1.25rem;
-      border: 1px solid rgba(16, 42, 67, 0.2);
+      border: 1px solid rgba(155, 73, 72, 0.2);
       text-transform: uppercase;
       letter-spacing: 0.06em;
     }
@@ -69,7 +69,7 @@
       letter-spacing: -0.03em;
 
       .highlight {
-        background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
+        background: linear-gradient(135deg, #9B4948 0%, #743332 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
@@ -151,7 +151,7 @@
 
         &:hover {
           background: #F7F5EF;
-          color: #0B1E30;
+          color: #743332;
           border-color: #DFC48C;
           transform: translateY(-1px);
         }
@@ -163,11 +163,11 @@
   .compliance-banner {
     background: linear-gradient(135deg, #F7F5EF 0%, #F7F5EF 100%);
     border: 1px solid #DFC48C;
-    border-left: 5px solid #102A43;
+    border-left: 5px solid #9B4948;
     border-radius: 1rem;
     padding: 1.75rem 2rem;
     margin-bottom: 2rem;
-    box-shadow: 0 10px 25px -5px rgba(16, 42, 67, 0.08);
+    box-shadow: 0 10px 25px -5px rgba(155, 73, 72, 0.08);
 
     .compliance-header {
       display: flex;
@@ -175,7 +175,7 @@
       gap: 1.25rem;
 
       .compliance-icon {
-        color: #1D4268;
+        color: #B55F5E;
         font-size: 2.25rem;
         margin-top: 0.15rem;
         flex-shrink: 0;
@@ -189,7 +189,7 @@
       }
 
       .compliance-desc {
-        color: #0B1E30;
+        color: #743332;
         font-size: 0.95rem;
         line-height: 1.65;
 
@@ -230,8 +230,8 @@
           width: 44px;
           height: 44px;
           border-radius: 10px;
-          background: rgba(16, 42, 67, 0.1);
-          color: #0B1E30;
+          background: rgba(155, 73, 72, 0.1);
+          color: #743332;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -280,7 +280,7 @@
           line-height: 1.7;
 
           &::marker {
-            color: #102A43;
+            color: #9B4948;
             font-weight: bold;
           }
 
@@ -289,7 +289,7 @@
           }
 
           a {
-            color: #1D4268;
+            color: #B55F5E;
             text-decoration: none;
             font-weight: 500;
 
@@ -319,15 +319,15 @@
             width: 32px;
             height: 32px;
             border-radius: 50%;
-            background: rgba(16, 42, 67, 0.15);
-            color: #0B1E30;
+            background: rgba(155, 73, 72, 0.15);
+            color: #743332;
             font-weight: 700;
             font-size: 0.9rem;
             display: flex;
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
-            border: 1px solid rgba(16, 42, 67, 0.3);
+            border: 1px solid rgba(155, 73, 72, 0.3);
           }
 
           p {
@@ -383,7 +383,7 @@
         &:hover {
           background: #ffffff;
           border-color: #DFC48C;
-          box-shadow: 0 10px 25px -4px rgba(16, 42, 67, 0.08);
+          box-shadow: 0 10px 25px -4px rgba(155, 73, 72, 0.08);
           transform: translateY(-2px);
         }
 
@@ -417,7 +417,7 @@
 
             &.badge-mobile {
               background: #F7F5EF;
-              color: #0B1E30;
+              color: #743332;
               border: 1px solid #DFC48C;
             }
 
@@ -459,7 +459,7 @@
             line-height: 1.6;
 
             &::marker {
-              color: #102A43;
+              color: #9B4948;
             }
           }
         }
@@ -470,7 +470,7 @@
         background: #f8fafc;
         border-radius: 0.75rem;
         border: 1px solid #e2e8f0;
-        border-left: 4px solid #102A43;
+        border-left: 4px solid #9B4948;
         padding: 1.5rem;
         margin-bottom: 1.5rem;
 
@@ -521,7 +521,7 @@
             margin-bottom: 0.4rem;
 
             &::marker {
-              color: #102A43;
+              color: #9B4948;
             }
 
             strong {
@@ -553,10 +553,10 @@
         &.alert-info {
           background: #F7F5EF;
           border: 1px solid #DFC48C;
-          color: #0B1E30;
+          color: #743332;
 
           .alert-icon {
-            color: #1D4268;
+            color: #B55F5E;
           }
         }
 
@@ -601,7 +601,7 @@
             width: 36px;
             height: 36px;
             border-radius: 50%;
-            background: #102A43;
+            background: #9B4948;
             color: #ffffff;
             font-weight: 700;
             font-size: 1rem;
@@ -687,7 +687,7 @@
           text-align: center;
 
           .contact-icon {
-            color: #102A43;
+            color: #9B4948;
             margin-bottom: 0.5rem;
           }
 
@@ -700,11 +700,11 @@
 
           .contact-value {
             font-size: 0.95rem;
-            color: #0B1E30;
+            color: #743332;
             font-weight: 600;
 
             a {
-              color: #0B1E30;
+              color: #743332;
               text-decoration: none;
 
               &:hover {

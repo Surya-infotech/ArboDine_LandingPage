@@ -88,7 +88,7 @@ const PrivacyPolicy = () => {
         {/* Table of Contents */}
         <Box className="toc-container">
           <Box className="toc-header">
-            <InfoOutlinedIcon sx={{ fontSize: 18, color: '#102A43' }} />
+            <InfoOutlinedIcon sx={{ fontSize: 18, color: '#9B4948' }} />
             Quick Navigation & Key Sections
           </Box>
           <Box className="toc-pills">
@@ -590,7 +590,7 @@ const PrivacyPolicy = () => {
                   <span className="card-title">Right to Deletion</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
-                  You have the right to request permanent deletion of your account and personal data. Learn more in our <a href="/data-deletion-policy" style={{ color: '#102A43', fontWeight: 600 }}>Data Deletion Policy</a>.
+                  You have the right to request permanent deletion of your account and personal data. Learn more in our <a href="/data-deletion-policy" style={{ color: '#9B4948', fontWeight: 600 }}>Data Deletion Policy</a>.
                 </Typography>
               </Box>
 

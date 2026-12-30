@@ -158,8 +158,8 @@ const FAQPage = () => {
             mt: 8,
             p: 4,
             borderRadius: 4,
-            background: 'linear-gradient(135deg, rgba(16, 42, 67, 0.12) 0%, rgba(16, 42, 67, 0.18) 100%)',
-            border: '1px solid rgba(16, 42, 67, 0.3)',
+            background: 'linear-gradient(135deg, rgba(155, 73, 72, 0.12) 0%, rgba(155, 73, 72, 0.18) 100%)',
+            border: '1px solid rgba(155, 73, 72, 0.3)',
             textAlign: 'center'
           }}
         >
@@ -177,15 +177,15 @@ const FAQPage = () => {
               startIcon={<SupportAgentIcon />}
               sx={{
                 borderRadius: 50,
-                borderColor: '#0B1E30',
-                color: '#102A43',
+                borderColor: '#743332',
+                color: '#9B4948',
                 px: 3,
                 py: 1.2,
                 textTransform: 'none',
                 fontWeight: 600,
                 '&:hover': {
-                  borderColor: '#102A43',
-                  background: 'rgba(16, 42, 67, 0.15)'
+                  borderColor: '#9B4948',
+                  background: 'rgba(155, 73, 72, 0.15)'
                 }
               }}
             >
@@ -198,15 +198,15 @@ const FAQPage = () => {
               startIcon={<RocketLaunchIcon />}
               sx={{
                 borderRadius: 50,
-                background: '#0B1E30',
+                background: '#743332',
                 color: '#fff',
                 px: 3.5,
                 py: 1.2,
                 textTransform: 'none',
                 fontWeight: 600,
-                boxShadow: '0 4px 14px rgba(16, 42, 67, 0.35)',
+                boxShadow: '0 4px 14px rgba(155, 73, 72, 0.35)',
                 '&:hover': {
-                  background: '#102A43'
+                  background: '#9B4948'
                 }
               }}
             >
