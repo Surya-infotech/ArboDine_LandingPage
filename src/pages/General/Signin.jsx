@@ -758,7 +758,7 @@ const OwnerLogin = () => {
                             <ul>
                                 {languages.map((language) => (
                                     <li
-                                        key={language.code}
+                                        key={language.name}
                                         className={language.name === selectedLanguage ? 'selected' : ''}
                                         onClick={() => handleLanguageSelect(language)}
                                     >

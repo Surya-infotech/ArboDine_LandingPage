@@ -260,8 +260,8 @@ const WhyArboDine = () => {
     },
     {
       feature: 'Arabic & Multi-Language RTL',
-      hint: '18 global languages with native Arabic & Farsi Right-to-Left (RTL) alignment',
-      arbodine: '18 Languages (Arabic & Farsi RTL)',
+      hint: '20 global languages with native Arabic & Farsi Right-to-Left (RTL) alignment',
+      arbodine: '20 Languages (Arabic & Farsi RTL)',
       toast: 'No Arabic / RTL support',
       square: 'English & Spanish only',
       legacy: 'English single-language only'

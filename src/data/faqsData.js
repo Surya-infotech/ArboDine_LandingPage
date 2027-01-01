@@ -74,7 +74,7 @@ export const faqsData = [
     category: 'Features & POS',
     question: 'Does ArboDine include a Customer Facing Display (CFD) for dual-screen counters?',
     shortAnswer: 'Yes. Every POS station has a paired zero-login Customer Facing Display URL synced in 0ms via BroadcastChannel and cross-device cloud sync.',
-    answer: 'Yes. Each POS station generates a dedicated Customer Facing Display link showing a branded welcome screen, live itemized cart with savings and taxes, cash tendered and change due or QR payment prompts, and order token confirmation numbers—with 18-language RTL support.'
+    answer: 'Yes. Each POS station generates a dedicated Customer Facing Display link showing a branded welcome screen, live itemized cart with savings and taxes, cash tendered and change due or QR payment prompts, and order token confirmation numbers—with 20-language RTL support.'
   },
   {
     id: 'pos-register-shifts',

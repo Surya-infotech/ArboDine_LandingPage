@@ -3,6 +3,7 @@ export const SELECTED_LANGUAGE_KEY = 'selectedLanguage';
 export const LANGUAGE_SOURCE_KEY = 'selectedLanguageSource';
 
 const LANGUAGE_OPTIONS = [
+    { name: 'Afrikaans', code: 'ZA', bcp47: 'af' },
     { name: 'Arabic', code: 'SA', bcp47: 'ar' },
     { name: 'Chinese (S)', code: 'CN', bcp47: 'zh-CN' },
     { name: 'Chinese (T)', code: 'TW', bcp47: 'zh-TW' },
@@ -21,9 +22,11 @@ const LANGUAGE_OPTIONS = [
     { name: 'Russian', code: 'RU', bcp47: 'ru' },
     { name: 'Spanish', code: 'ES', bcp47: 'es' },
     { name: 'Turkish', code: 'TR', bcp47: 'tr' },
+    { name: 'Zulu', code: 'ZA', bcp47: 'zu' },
 ];
 
 const LOCALE_BASE_TO_LANGUAGE = {
+    af: 'Afrikaans',
     ar: 'Arabic',
     nl: 'Dutch',
     en: 'English',
@@ -41,6 +44,7 @@ const LOCALE_BASE_TO_LANGUAGE = {
     ru: 'Russian',
     es: 'Spanish',
     tr: 'Turkish',
+    zu: 'Zulu',
 };
 
 const TRADITIONAL_CHINESE_SUBTAGS = new Set(['hant', 'tw', 'hk', 'mo']);

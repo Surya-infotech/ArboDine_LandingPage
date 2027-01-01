@@ -85,7 +85,7 @@ const Languages = () => {
         >
           {languages.map((language, index) => (
             <Box
-              key={language.code}
+              key={language.name}
               className="language-item"
               sx={{
                 display: 'grid',

@@ -141,7 +141,7 @@ const SYSTEM_MODULES = [
       'Menu-Assigned Public KDS (/Public/KOT) with 2-Way Bumping & Recall Completed/Cancelled KOTs',
       'Web Bluetooth ESC/POS Auto-Printing, Kitchen Chimes & Color Cook Timers (Green → Amber → Red)',
       'Contactless Table QR Ordering with 1-Tap Call Waiter Assistance & Add-More-Items',
-      'Full 18-Language & RTL Layout Support Across All Public Counter, Customer & Kitchen Screens'
+      'Full 20-Language & RTL Layout Support Across All Public Counter, Customer & Kitchen Screens'
     ],
     primaryLink: '/features/customer-facing-display',
     primaryLinkText: 'Explore Customer Display',
